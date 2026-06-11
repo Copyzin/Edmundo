@@ -1,0 +1,4 @@
+Antes de qualquer ação, leia integralmente CLAUDE.md, landing-patterns.md
+e design.md desta raiz. Em sua primeira resposta substancial, confirme em
+português do Brasil 5 das regras críticas listadas no resumo executivo do
+landing-patterns.md (§0). Só depois disso comece a trabalhar no que eu pedi.

@@ -1,0 +1,20 @@
+# Validacao / capturas
+.playwright-mcp/
+_trace/
+*-view.png
+hero-*.png
+full-*.png
+menu-*.png
+sticky-*.png
+trace-*.png
+
+# Sistema operacional
+Thumbs.db
+.DS_Store
+
+# Editores
+.vscode/
+.idea/
+
+# Dependencias (caso evolua para build no futuro)
+node_modules/
