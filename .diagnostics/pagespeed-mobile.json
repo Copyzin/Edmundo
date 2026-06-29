@@ -1,0 +1,3280 @@
+{
+  "loadingExperience": {
+    "initial_url": "https://nejmadvocacia.com.br/"
+  },
+  "categories": {
+    "performance": {
+      "id": "performance",
+      "title": "Performance",
+      "score": 0.61,
+      "auditRefs": [
+        {
+          "id": "first-contentful-paint",
+          "weight": 10,
+          "group": "metrics",
+          "acronym": "FCP"
+        },
+        {
+          "id": "largest-contentful-paint",
+          "weight": 25,
+          "group": "metrics",
+          "acronym": "LCP"
+        },
+        {
+          "id": "total-blocking-time",
+          "weight": 30,
+          "group": "metrics",
+          "acronym": "TBT"
+        },
+        {
+          "id": "cumulative-layout-shift",
+          "weight": 25,
+          "group": "metrics",
+          "acronym": "CLS"
+        },
+        {
+          "id": "speed-index",
+          "weight": 10,
+          "group": "metrics",
+          "acronym": "SI"
+        },
+        {
+          "id": "cache-insight",
+          "weight": 0,
+          "group": "insights"
+        },
+        {
+          "id": "cls-culprits-insight",
+          "weight": 0,
+          "group": "insights"
+        },
+        {
+          "id": "document-latency-insight",
+          "weight": 0,
+          "group": "insights"
+        },
+        {
+          "id": "dom-size-insight",
+          "weight": 0,
+          "group": "insights"
+        },
+        {
+          "id": "duplicated-javascript-insight",
+          "weight": 0,
+          "group": "insights"
+        },
+        {
+          "id": "font-display-insight",
+          "weight": 0,
+          "group": "insights"
+        },
+        {
+          "id": "forced-reflow-insight",
+          "weight": 0,
+          "group": "insights"
+        },
+        {
+          "id": "image-delivery-insight",
+          "weight": 0,
+          "group": "insights"
+        },
+        {
+          "id": "inp-breakdown-insight",
+          "weight": 0,
+          "group": "insights"
+        },
+        {
+          "id": "lcp-breakdown-insight",
+          "weight": 0,
+          "group": "insights"
+        },
+        {
+          "id": "lcp-discovery-insight",
+          "weight": 0,
+          "group": "insights"
+        },
+        {
+          "id": "legacy-javascript-insight",
+          "weight": 0,
+          "group": "insights"
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "weight": 0,
+          "group": "insights"
+        },
+        {
+          "id": "render-blocking-insight",
+          "weight": 0,
+          "group": "insights"
+        },
+        {
+          "id": "third-parties-insight",
+          "weight": 0,
+          "group": "insights"
+        },
+        {
+          "id": "viewport-insight",
+          "weight": 0,
+          "group": "insights"
+        },
+        {
+          "id": "interactive",
+          "weight": 0,
+          "group": "hidden",
+          "acronym": "TTI"
+        },
+        {
+          "id": "max-potential-fid",
+          "weight": 0,
+          "group": "hidden"
+        },
+        {
+          "id": "unminified-css",
+          "weight": 0,
+          "group": "diagnostics"
+        },
+        {
+          "id": "unminified-javascript",
+          "weight": 0,
+          "group": "diagnostics"
+        },
+        {
+          "id": "unused-css-rules",
+          "weight": 0,
+          "group": "diagnostics"
+        },
+        {
+          "id": "unused-javascript",
+          "weight": 0,
+          "group": "diagnostics"
+        },
+        {
+          "id": "total-byte-weight",
+          "weight": 0,
+          "group": "diagnostics"
+        },
+        {
+          "id": "user-timings",
+          "weight": 0,
+          "group": "diagnostics"
+        },
+        {
+          "id": "bootup-time",
+          "weight": 0,
+          "group": "diagnostics"
+        },
+        {
+          "id": "mainthread-work-breakdown",
+          "weight": 0,
+          "group": "diagnostics"
+        },
+        {
+          "id": "long-tasks",
+          "weight": 0,
+          "group": "diagnostics"
+        },
+        {
+          "id": "non-composited-animations",
+          "weight": 0,
+          "group": "diagnostics"
+        },
+        {
+          "id": "unsized-images",
+          "weight": 0,
+          "group": "diagnostics"
+        },
+        {
+          "id": "network-requests",
+          "weight": 0,
+          "group": "hidden"
+        },
+        {
+          "id": "network-rtt",
+          "weight": 0,
+          "group": "hidden"
+        },
+        {
+          "id": "network-server-latency",
+          "weight": 0,
+          "group": "hidden"
+        },
+        {
+          "id": "main-thread-tasks",
+          "weight": 0,
+          "group": "hidden"
+        },
+        {
+          "id": "diagnostics",
+          "weight": 0,
+          "group": "hidden"
+        },
+        {
+          "id": "metrics",
+          "weight": 0,
+          "group": "hidden"
+        },
+        {
+          "id": "screenshot-thumbnails",
+          "weight": 0,
+          "group": "hidden"
+        },
+        {
+          "id": "final-screenshot",
+          "weight": 0,
+          "group": "hidden"
+        },
+        {
+          "id": "script-treemap-data",
+          "weight": 0,
+          "group": "hidden"
+        },
+        {
+          "id": "resource-summary",
+          "weight": 0,
+          "group": "hidden"
+        },
+        {
+          "id": "redirects",
+          "weight": 0,
+          "group": "hidden"
+        },
+        {
+          "id": "server-response-time",
+          "weight": 0,
+          "group": "hidden"
+        },
+        {
+          "id": "layout-shifts",
+          "weight": 0,
+          "group": "hidden"
+        }
+      ]
+    }
+  },
+  "audits": {
+    "first-contentful-paint": {
+      "id": "first-contentful-paint",
+      "title": "First Contentful Paint",
+      "description": "First Contentful Paint marks the time at which the first text or image is painted. [Learn more about the First Contentful Paint metric](https://developer.chrome.com/docs/lighthouse/performance/first-contentful-paint/).",
+      "score": 0.05,
+      "scoreDisplayMode": "numeric",
+      "displayValue": "5.6 s",
+      "numericValue": 5586.29531718719,
+      "numericUnit": "millisecond"
+    },
+    "largest-contentful-paint": {
+      "id": "largest-contentful-paint",
+      "title": "Largest Contentful Paint",
+      "description": "Largest Contentful Paint marks the time at which the largest text or image is painted. [Learn more about the Largest Contentful Paint metric](https://developer.chrome.com/docs/lighthouse/performance/lighthouse-largest-contentful-paint/)",
+      "score": 0.06,
+      "scoreDisplayMode": "numeric",
+      "displayValue": "6.9 s",
+      "numericValue": 6936.29531718719,
+      "numericUnit": "millisecond"
+    },
+    "total-blocking-time": {
+      "id": "total-blocking-time",
+      "title": "Total Blocking Time",
+      "description": "Sum of all time periods between FCP and Time to Interactive, when task length exceeded 50ms, expressed in milliseconds. [Learn more about the Total Blocking Time metric](https://developer.chrome.com/docs/lighthouse/performance/lighthouse-total-blocking-time/).",
+      "score": 1,
+      "scoreDisplayMode": "numeric",
+      "displayValue": "0 ms",
+      "numericValue": 0,
+      "numericUnit": "millisecond"
+    },
+    "cumulative-layout-shift": {
+      "id": "cumulative-layout-shift",
+      "title": "Cumulative Layout Shift",
+      "description": "Cumulative Layout Shift measures the movement of visible elements within the viewport. [Learn more about the Cumulative Layout Shift metric](https://web.dev/articles/cls).",
+      "score": 1,
+      "scoreDisplayMode": "numeric",
+      "displayValue": "0",
+      "details": {
+        "type": "debugdata",
+        "items": [
+          {
+            "newEngineResult": {
+              "cumulativeLayoutShiftMainFrame": 0,
+              "cumulativeLayoutShift": 0
+            },
+            "cumulativeLayoutShiftMainFrame": 0,
+            "newEngineResultDiffered": false
+          }
+        ]
+      },
+      "numericValue": 0,
+      "numericUnit": "unitless"
+    },
+    "speed-index": {
+      "id": "speed-index",
+      "title": "Speed Index",
+      "description": "Speed Index shows how quickly the contents of a page are visibly populated. [Learn more about the Speed Index metric](https://developer.chrome.com/docs/lighthouse/performance/speed-index/).",
+      "score": 0.43,
+      "scoreDisplayMode": "numeric",
+      "displayValue": "6.2 s",
+      "numericValue": 6202.04058087262,
+      "numericUnit": "millisecond"
+    },
+    "cache-insight": {
+      "id": "cache-insight",
+      "title": "Use efficient cache lifetimes",
+      "description": "A long cache lifetime can speed up repeat visits to your page. [Learn more about caching](https://developer.chrome.com/docs/performance/insights/cache).",
+      "score": 1,
+      "scoreDisplayMode": "metricSavings",
+      "metricSavings": {
+        "LCP": 0,
+        "FCP": 0
+      },
+      "details": {
+        "debugData": {
+          "wastedBytes": 0,
+          "type": "debugdata"
+        },
+        "headings": [
+          {
+            "valueType": "url",
+            "key": "url",
+            "label": "Request"
+          },
+          {
+            "valueType": "ms",
+            "key": "cacheLifetimeMs",
+            "label": "Cache TTL",
+            "displayUnit": "duration"
+          },
+          {
+            "granularity": 1,
+            "key": "totalBytes",
+            "label": "Transfer Size",
+            "valueType": "bytes",
+            "displayUnit": "kb"
+          }
+        ],
+        "type": "table",
+        "items": []
+      }
+    },
+    "cls-culprits-insight": {
+      "id": "cls-culprits-insight",
+      "title": "Layout shift culprits",
+      "description": "Layout shifts occur when elements move absent any user interaction. [Investigate the causes of layout shifts](https://developer.chrome.com/docs/performance/insights/cls-culprit), such as elements being added, removed, or their fonts changing as the page loads.",
+      "score": 1,
+      "scoreDisplayMode": "numeric",
+      "metricSavings": {
+        "CLS": 0
+      },
+      "details": {
+        "items": [],
+        "type": "list"
+      }
+    },
+    "document-latency-insight": {
+      "id": "document-latency-insight",
+      "title": "Document request latency",
+      "description": "Your first network request is the most important. [Reduce its latency](https://developer.chrome.com/docs/performance/insights/document-latency) by avoiding redirects, ensuring a fast server response, and enabling text compression.",
+      "score": 1,
+      "scoreDisplayMode": "metricSavings",
+      "metricSavings": {
+        "LCP": 0,
+        "FCP": 0
+      },
+      "details": {
+        "items": {
+          "serverResponseIsFast": {
+            "label": "Server responds quickly (observed 20 ms)",
+            "value": true
+          },
+          "noRedirects": {
+            "value": true,
+            "label": "Avoids redirects"
+          },
+          "usesCompression": {
+            "label": "Applies text compression",
+            "value": true
+          }
+        },
+        "type": "checklist",
+        "debugData": {
+          "type": "debugdata",
+          "uncompressedResponseBytes": 0,
+          "wastedBytes": 0,
+          "serverResponseTime": 20,
+          "redirectDuration": 0
+        }
+      }
+    },
+    "dom-size-insight": {
+      "id": "dom-size-insight",
+      "title": "Optimize DOM size",
+      "description": "A large DOM can increase the duration of style calculations and layout reflows, impacting page responsiveness. A large DOM will also increase memory usage. [Learn how to avoid an excessive DOM size](https://developer.chrome.com/docs/performance/insights/dom-size).",
+      "score": 1,
+      "scoreDisplayMode": "informative",
+      "metricSavings": {
+        "INP": 0
+      },
+      "details": {
+        "debugData": {
+          "maxDepth": 12,
+          "maxChildren": 37,
+          "totalElements": 760,
+          "type": "debugdata"
+        },
+        "type": "table",
+        "headings": [
+          {
+            "label": "Statistic",
+            "valueType": "text",
+            "key": "statistic"
+          },
+          {
+            "valueType": "node",
+            "key": "node",
+            "label": "Element"
+          },
+          {
+            "valueType": "numeric",
+            "key": "value",
+            "label": "Value"
+          }
+        ],
+        "items": [
+          {
+            "statistic": "Total elements",
+            "value": {
+              "value": 760,
+              "type": "numeric",
+              "granularity": 1
+            }
+          },
+          {
+            "node": {
+              "snippet": "<span class=\"curve-char\" style=\"transform: scaleY(1);\">",
+              "nodeLabel": "E",
+              "lhId": "page-9-SPAN",
+              "boundingRect": {
+                "top": 250,
+                "right": 66,
+                "width": 20,
+                "bottom": 277,
+                "left": 45,
+                "height": 28
+              },
+              "path": "1,HTML,1,BODY,4,MAIN,1,SECTION,2,DIV,0,DIV,3,DIV,0,DIV,1,DIV,0,DIV,0,DIV,0,SPAN,0,SPAN",
+              "selector": "div.hero-title-tilt > div.hero-mark > span.hero-mark-line > span.curve-char",
+              "type": "node"
+            },
+            "value": {
+              "type": "numeric",
+              "value": 12,
+              "granularity": 1
+            },
+            "statistic": "DOM depth"
+          },
+          {
+            "node": {
+              "type": "node",
+              "lhId": "page-8-P",
+              "boundingRect": {
+                "top": 1607,
+                "right": 396,
+                "width": 380,
+                "height": 180,
+                "bottom": 1787,
+                "left": 16
+              },
+              "path": "1,HTML,1,BODY,4,MAIN,3,DIV,1,SECTION,0,DIV,0,DIV,2,DIV,2,P",
+              "selector": "div.wrap > div.grid > div.about-body > p.about-lede",
+              "snippet": "<p data-anim=\"text-trace\" class=\"about-lede font-display text-ink\" data-i18n=\"about.lede\" style=\"--trace-color: rgb(23, 22, 23);\">",
+              "nodeLabel": "O Edmundo Nejm Jr. Advocacia atua ao lado de empresas, socios e investidores em…"
+            },
+            "value": {
+              "granularity": 1,
+              "value": 37,
+              "type": "numeric"
+            },
+            "statistic": "Most children"
+          }
+        ]
+      },
+      "numericValue": 760,
+      "numericUnit": "element"
+    },
+    "duplicated-javascript-insight": {
+      "id": "duplicated-javascript-insight",
+      "title": "Duplicated JavaScript",
+      "description": "Remove large, [duplicate JavaScript modules](https://developer.chrome.com/docs/performance/insights/duplicated-javascript) from bundles to reduce unnecessary bytes consumed by network activity.",
+      "score": 1,
+      "scoreDisplayMode": "metricSavings",
+      "metricSavings": {
+        "LCP": 0,
+        "FCP": 0
+      },
+      "details": {
+        "debugData": {
+          "wastedBytes": 0,
+          "type": "debugdata"
+        },
+        "headings": [
+          {
+            "valueType": "code",
+            "key": "source",
+            "subItemsHeading": {
+              "valueType": "url",
+              "key": "url"
+            },
+            "label": "Source"
+          },
+          {
+            "subItemsHeading": {
+              "key": "sourceTransferBytes"
+            },
+            "label": "Duplicated bytes",
+            "key": "wastedBytes",
+            "granularity": 10,
+            "valueType": "bytes"
+          }
+        ],
+        "type": "table",
+        "items": []
+      }
+    },
+    "font-display-insight": {
+      "id": "font-display-insight",
+      "title": "Font display",
+      "description": "Consider setting [font-display](https://developer.chrome.com/docs/performance/insights/font-display) to swap or optional to ensure text is consistently visible. swap can be further optimized to mitigate layout shifts with [font metric overrides](https://developer.chrome.com/blog/font-fallbacks).",
+      "score": 1,
+      "scoreDisplayMode": "metricSavings",
+      "metricSavings": {
+        "INP": 0
+      },
+      "details": {
+        "headings": [
+          {
+            "label": "URL",
+            "valueType": "url",
+            "key": "url"
+          },
+          {
+            "label": "Est Savings",
+            "valueType": "ms",
+            "key": "wastedMs"
+          }
+        ],
+        "type": "table",
+        "skipSumming": [
+          "wastedMs"
+        ],
+        "items": []
+      }
+    },
+    "forced-reflow-insight": {
+      "id": "forced-reflow-insight",
+      "title": "Forced reflow",
+      "description": "A forced reflow occurs when JavaScript queries geometric properties (such as offsetWidth) after styles have been invalidated by a change to the DOM state. This can result in poor performance. Learn more about [forced reflows](https://developer.chrome.com/docs/performance/insights/forced-reflow) and possible mitigations.",
+      "score": 0,
+      "scoreDisplayMode": "numeric",
+      "details": {
+        "items": [
+          {
+            "items": [
+              {
+                "reflowTime": 15.133,
+                "source": {
+                  "column": 17321,
+                  "urlProvider": "network",
+                  "url": "https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js",
+                  "line": 10,
+                  "type": "source-location"
+                }
+              }
+            ],
+            "headings": [
+              {
+                "label": "Top function call",
+                "valueType": "source-location",
+                "key": "source"
+              },
+              {
+                "valueType": "ms",
+                "key": "reflowTime",
+                "granularity": 1,
+                "label": "Total reflow time"
+              }
+            ],
+            "type": "table"
+          },
+          {
+            "headings": [
+              {
+                "label": "Source",
+                "key": "source",
+                "valueType": "source-location"
+              },
+              {
+                "key": "reflowTime",
+                "valueType": "ms",
+                "granularity": 1,
+                "label": "Total reflow time"
+              }
+            ],
+            "type": "table",
+            "items": [
+              {
+                "reflowTime": 73.209,
+                "source": {
+                  "url": "https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js",
+                  "line": 9,
+                  "type": "source-location",
+                  "urlProvider": "network",
+                  "column": 33734
+                }
+              },
+              {
+                "source": {
+                  "urlProvider": "network",
+                  "url": "https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js",
+                  "line": 9,
+                  "type": "source-location",
+                  "column": 13363
+                },
+                "reflowTime": 15.184
+              },
+              {
+                "reflowTime": 0.286,
+                "source": {
+                  "column": 12623,
+                  "urlProvider": "network",
+                  "url": "https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js",
+                  "line": 9,
+                  "type": "source-location"
+                }
+              },
+              {
+                "source": {
+                  "url": "https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js",
+                  "line": 9,
+                  "type": "source-location",
+                  "urlProvider": "network",
+                  "column": 16743
+                },
+                "reflowTime": 0.28
+              },
+              {
+                "reflowTime": 45.573,
+                "source": {
+                  "column": 21,
+                  "url": "https://nejmadvocacia.com.br/assets/js/main.js?v=23",
+                  "type": "source-location",
+                  "line": 42,
+                  "urlProvider": "network"
+                }
+              },
+              {
+                "reflowTime": 0.274,
+                "source": {
+                  "url": "https://nejmadvocacia.com.br/assets/js/main.js?v=23",
+                  "type": "source-location",
+                  "line": 106,
+                  "urlProvider": "network",
+                  "column": 32
+                }
+              },
+              {
+                "reflowTime": 8.037,
+                "source": {
+                  "url": "https://nejmadvocacia.com.br/assets/js/main.js?v=23",
+                  "line": 320,
+                  "type": "source-location",
+                  "urlProvider": "network",
+                  "column": 21
+                }
+              },
+              {
+                "source": {
+                  "urlProvider": "network",
+                  "type": "source-location",
+                  "line": 9,
+                  "url": "https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js",
+                  "column": 55073
+                },
+                "reflowTime": 12.618
+              },
+              {
+                "source": {
+                  "column": 9918,
+                  "urlProvider": "network",
+                  "url": "https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js",
+                  "line": 9,
+                  "type": "source-location"
+                },
+                "reflowTime": 3.287
+              },
+              {
+                "reflowTime": 0.755,
+                "source": {
+                  "column": 26,
+                  "line": 489,
+                  "type": "source-location",
+                  "url": "https://nejmadvocacia.com.br/assets/js/main.js?v=23",
+                  "urlProvider": "network"
+                }
+              },
+              {
+                "reflowTime": 0.993,
+                "source": {
+                  "urlProvider": "network",
+                  "line": 501,
+                  "type": "source-location",
+                  "url": "https://nejmadvocacia.com.br/assets/js/main.js?v=23",
+                  "column": 19
+                }
+              },
+              {
+                "reflowTime": 0.368,
+                "source": {
+                  "column": 3496,
+                  "urlProvider": "network",
+                  "line": 9,
+                  "type": "source-location",
+                  "url": "https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"
+                }
+              }
+            ]
+          }
+        ],
+        "type": "list"
+      }
+    },
+    "image-delivery-insight": {
+      "id": "image-delivery-insight",
+      "title": "Improve image delivery",
+      "description": "Reducing the download time of images can improve the perceived load time of the page and LCP. [Learn more about optimizing image size](https://developer.chrome.com/docs/performance/insights/image-delivery)",
+      "score": 0,
+      "scoreDisplayMode": "metricSavings",
+      "displayValue": "Est savings of 226 KiB",
+      "metricSavings": {
+        "LCP": 1200,
+        "FCP": 0
+      },
+      "details": {
+        "debugData": {
+          "wastedBytes": 231295,
+          "type": "debugdata"
+        },
+        "headings": [
+          {
+            "key": "node",
+            "valueType": "node"
+          },
+          {
+            "valueType": "url",
+            "key": "url",
+            "subItemsHeading": {
+              "valueType": "text",
+              "key": "reason"
+            },
+            "label": "URL"
+          },
+          {
+            "label": "Resource Size",
+            "valueType": "bytes",
+            "key": "totalBytes"
+          },
+          {
+            "valueType": "bytes",
+            "key": "wastedBytes",
+            "subItemsHeading": {
+              "key": "wastedBytes",
+              "valueType": "bytes"
+            },
+            "label": "Est Savings"
+          }
+        ],
+        "type": "table",
+        "items": [
+          {
+            "node": {
+              "nodeLabel": "Edmundo Nejm Jr. Advocacia",
+              "snippet": "<img src=\"assets/images/logo-full.png\" alt=\"Edmundo Nejm Jr. Advocacia\" class=\"h-11 sm:h-12 w-auto -my-1\">",
+              "path": "1,HTML,1,BODY,1,HEADER,0,DIV,0,DIV,0,A,0,IMG",
+              "selector": "div.w-full > div.header-inner > a.header-logo > img.h-11",
+              "lhId": "page-0-IMG",
+              "boundingRect": {
+                "top": 16,
+                "right": 142,
+                "width": 118,
+                "height": 44,
+                "left": 24,
+                "bottom": 60
+              },
+              "type": "node"
+            },
+            "subItems": {
+              "type": "subitems",
+              "items": [
+                {
+                  "wastedBytes": 231295,
+                  "reason": "This image file is larger than it needs to be (1938x724) for its displayed dimensions (118x44). Use responsive images to reduce the image download size."
+                }
+              ]
+            },
+            "wastedBytes": 231295,
+            "totalBytes": 232152,
+            "url": "https://nejmadvocacia.com.br/assets/images/logo-full.png"
+          }
+        ]
+      }
+    },
+    "inp-breakdown-insight": {
+      "id": "inp-breakdown-insight",
+      "title": "INP breakdown",
+      "description": "Start investigating [how to improve INP](https://developer.chrome.com/docs/performance/insights/inp-breakdown) by looking at the longest subpart.",
+      "score": null,
+      "scoreDisplayMode": "notApplicable"
+    },
+    "lcp-breakdown-insight": {
+      "id": "lcp-breakdown-insight",
+      "title": "LCP breakdown",
+      "description": "Each [subpart has specific improvement strategies](https://developer.chrome.com/docs/performance/insights/lcp-breakdown). Ideally, most of the LCP time should be spent on loading the resources, not within delays.",
+      "score": 0,
+      "scoreDisplayMode": "numeric",
+      "metricSavings": {
+        "LCP": 0
+      },
+      "details": {
+        "type": "list",
+        "items": [
+          {
+            "items": [
+              {
+                "duration": 20.147,
+                "label": "Time to first byte",
+                "subpart": "timeToFirstByte"
+              },
+              {
+                "duration": 3515.683,
+                "label": "Element render delay",
+                "subpart": "elementRenderDelay"
+              }
+            ],
+            "headings": [
+              {
+                "label": "Subpart",
+                "valueType": "text",
+                "key": "label"
+              },
+              {
+                "label": "Duration",
+                "valueType": "ms",
+                "key": "duration"
+              }
+            ],
+            "type": "table"
+          },
+          {
+            "nodeLabel": "Assessoria em operações complexas nacionais e internacionais.",
+            "snippet": "<p data-anim=\"hero-fade\" class=\"hero-sub font-body\" data-i18n=\"hero.sub\" style=\"translate: none; rotate: none; scale: none;\">",
+            "selector": "div.hero-inner > div.flex > div.hero-action > p.hero-sub",
+            "path": "1,HTML,1,BODY,4,MAIN,1,SECTION,2,DIV,0,DIV,5,DIV,0,P",
+            "lhId": "page-1-P",
+            "boundingRect": {
+              "right": 388,
+              "top": 621,
+              "left": 24,
+              "bottom": 676,
+              "height": 55,
+              "width": 364
+            },
+            "type": "node"
+          }
+        ]
+      }
+    },
+    "lcp-discovery-insight": {
+      "id": "lcp-discovery-insight",
+      "title": "LCP request discovery",
+      "description": "[Optimize LCP](https://developer.chrome.com/docs/performance/insights/lcp-discovery) by making the LCP image discoverable from the HTML immediately, and avoiding lazy-loading",
+      "score": null,
+      "scoreDisplayMode": "notApplicable"
+    },
+    "legacy-javascript-insight": {
+      "id": "legacy-javascript-insight",
+      "title": "Legacy JavaScript",
+      "description": "Polyfills and transforms enable older browsers to use new JavaScript features. However, many aren't necessary for modern browsers. Consider modifying your JavaScript build process to not transpile [Baseline](https://web.dev/articles/baseline-and-polyfills) features, unless you know you must support older browsers. [Learn why most sites can deploy ES6+ code without transpiling](https://developer.chrome.com/docs/performance/insights/legacy-javascript)",
+      "score": 1,
+      "scoreDisplayMode": "metricSavings",
+      "metricSavings": {
+        "LCP": 0,
+        "FCP": 0
+      },
+      "details": {
+        "items": [],
+        "headings": [
+          {
+            "subItemsHeading": {
+              "valueType": "source-location",
+              "key": "location"
+            },
+            "label": "URL",
+            "valueType": "url",
+            "key": "url"
+          },
+          {
+            "valueType": "code",
+            "key": null,
+            "subItemsHeading": {
+              "key": "signal"
+            }
+          },
+          {
+            "valueType": "bytes",
+            "key": "wastedBytes",
+            "label": "Wasted bytes"
+          }
+        ],
+        "type": "table",
+        "debugData": {
+          "wastedBytes": 0,
+          "type": "debugdata"
+        }
+      }
+    },
+    "network-dependency-tree-insight": {
+      "id": "network-dependency-tree-insight",
+      "title": "Network dependency tree",
+      "description": "[Avoid chaining critical requests](https://developer.chrome.com/docs/performance/insights/network-dependency-tree) by reducing the length of chains, reducing the download size of resources, or deferring the download of unnecessary resources to improve page load.",
+      "score": 0,
+      "scoreDisplayMode": "numeric",
+      "metricSavings": {
+        "LCP": 0
+      },
+      "details": {
+        "items": [
+          {
+            "value": {
+              "type": "network-tree",
+              "longestChain": {
+                "duration": 1124
+              },
+              "chains": {
+                "D148856CAA2C398DF0193079A959AB27": {
+                  "navStartToEndTime": 423,
+                  "children": {
+                    "54.2": {
+                      "transferSize": 1890,
+                      "url": "https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Montserrat:wght@400;500;600&family=Inter:wght@400;500&display=swap",
+                      "children": {
+                        "54.29": {
+                          "transferSize": 26700,
+                          "url": "https://fonts.gstatic.com/s/cinzel/v26/8vIJ7ww63mVu7gt79mT7PkRXMw.woff2",
+                          "children": {},
+                          "navStartToEndTime": 1120
+                        },
+                        "54.46": {
+                          "transferSize": 38587,
+                          "url": "https://fonts.gstatic.com/s/cormorantgaramond/v21/co3bmX5slCNuHLi8bLeY9MK7whWMhyjYqXtKky2F7g.woff2",
+                          "children": {},
+                          "navStartToEndTime": 1119
+                        },
+                        "54.36": {
+                          "children": {},
+                          "navStartToEndTime": 1121,
+                          "transferSize": 40116,
+                          "url": "https://fonts.gstatic.com/s/cormorantgaramond/v21/co3ZmX5slCNuHLi8bLeY9MK7whWMhyjYrEtImSqn7B6D.woff2"
+                        },
+                        "54.58": {
+                          "url": "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7W0Q5nw.woff2",
+                          "transferSize": 49244,
+                          "children": {},
+                          "navStartToEndTime": 1119
+                        },
+                        "54.70": {
+                          "transferSize": 36320,
+                          "url": "https://fonts.gstatic.com/s/montserrat/v31/JTUSjIg1_i6t8kCHKm459WlhyyTh89Y.woff2",
+                          "children": {},
+                          "navStartToEndTime": 1120
+                        }
+                      },
+                      "navStartToEndTime": 433
+                    },
+                    "54.5": {
+                      "navStartToEndTime": 1016,
+                      "children": {},
+                      "transferSize": 13298,
+                      "url": "https://nejmadvocacia.com.br/assets/css/styles.css?v=25"
+                    },
+                    "54.3": {
+                      "isLongest": true,
+                      "transferSize": 1189,
+                      "children": {
+                        "54.81": {
+                          "url": "https://fonts.gstatic.com/s/materialsymbolsoutlined/v354/kJF1BvYX7BgnkSrUwT8OhrdQw4oELdPIeeII9v6oDMzByHX9rA6RzaxHMPdY43zj-jCxv3fzvRNU22ZXGJpEpjC_1v-p_4MrImHCIJIZrDDxHOejbdhzrA.woff2",
+                          "children": {},
+                          "navStartToEndTime": 1124,
+                          "transferSize": 347581,
+                          "isLongest": true
+                        }
+                      },
+                      "navStartToEndTime": 431,
+                      "url": "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,300,0,0&display=swap"
+                    },
+                    "54.4": {
+                      "children": {
+                        "54.4": {
+                          "transferSize": 127101,
+                          "url": "https://cdn.tailwindcss.com/3.4.17",
+                          "children": {},
+                          "navStartToEndTime": 503
+                        }
+                      },
+                      "navStartToEndTime": 503,
+                      "transferSize": 127101,
+                      "url": "https://cdn.tailwindcss.com/3.4.17"
+                    }
+                  },
+                  "url": "https://nejmadvocacia.com.br/",
+                  "isLongest": true,
+                  "transferSize": 10678
+                }
+              }
+            },
+            "type": "list-section"
+          },
+          {
+            "value": {
+              "items": [
+                {
+                  "subItems": {
+                    "type": "subitems",
+                    "items": []
+                  },
+                  "source": {
+                    "nodeLabel": "head > link",
+                    "snippet": "<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">",
+                    "selector": "head > link",
+                    "path": "1,HTML,0,HEAD,9,LINK",
+                    "boundingRect": {
+                      "right": 0,
+                      "top": 0,
+                      "bottom": 0,
+                      "left": 0,
+                      "height": 0,
+                      "width": 0
+                    },
+                    "lhId": "page-5-LINK",
+                    "type": "node"
+                  },
+                  "origin": "https://fonts.googleapis.com/"
+                },
+                {
+                  "subItems": {
+                    "type": "subitems",
+                    "items": []
+                  },
+                  "origin": "https://fonts.gstatic.com/",
+                  "source": {
+                    "type": "node",
+                    "selector": "head > link",
+                    "path": "1,HTML,0,HEAD,10,LINK",
+                    "lhId": "page-6-LINK",
+                    "boundingRect": {
+                      "top": 0,
+                      "right": 0,
+                      "width": 0,
+                      "height": 0,
+                      "left": 0,
+                      "bottom": 0
+                    },
+                    "nodeLabel": "head > link",
+                    "snippet": "<link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin=\"\">"
+                  }
+                }
+              ],
+              "headings": [
+                {
+                  "subItemsHeading": {
+                    "key": "warning"
+                  },
+                  "label": "Origin",
+                  "key": "origin",
+                  "valueType": "text"
+                },
+                {
+                  "valueType": "node",
+                  "key": "source",
+                  "label": "Source"
+                }
+              ],
+              "type": "table"
+            },
+            "title": "Preconnected origins",
+            "type": "list-section",
+            "description": "[preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints help the browser establish a connection earlier in the page load, saving time when the first request for that origin is made. The following are the origins that the page preconnected to."
+          },
+          {
+            "description": "Add [preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints to your most important origins, but try to use no more than 4.",
+            "type": "list-section",
+            "title": "Preconnect candidates",
+            "value": {
+              "value": "No additional origins are good candidates for preconnecting",
+              "type": "text"
+            }
+          }
+        ],
+        "type": "list"
+      }
+    },
+    "render-blocking-insight": {
+      "id": "render-blocking-insight",
+      "title": "Render-blocking requests",
+      "description": "Requests are blocking the page's initial render, which may delay LCP. [Deferring or inlining](https://developer.chrome.com/docs/performance/insights/render-blocking) can move these network requests out of the critical path.",
+      "score": 0,
+      "scoreDisplayMode": "metricSavings",
+      "displayValue": "Est savings of 4,320 ms",
+      "metricSavings": {
+        "LCP": 4300,
+        "FCP": 4300
+      },
+      "details": {
+        "type": "table",
+        "headings": [
+          {
+            "valueType": "url",
+            "key": "url",
+            "label": "URL"
+          },
+          {
+            "valueType": "bytes",
+            "key": "totalBytes",
+            "label": "Transfer Size"
+          },
+          {
+            "valueType": "timespanMs",
+            "key": "wastedMs",
+            "label": "Duration"
+          }
+        ],
+        "items": [
+          {
+            "totalBytes": 13298,
+            "wastedMs": 303,
+            "url": "https://nejmadvocacia.com.br/assets/css/styles.css?v=25"
+          },
+          {
+            "wastedMs": 777,
+            "url": "https://cdn.tailwindcss.com/3.4.17",
+            "totalBytes": 127101
+          },
+          {
+            "wastedMs": 751,
+            "url": "https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Montserrat:wght@400;500;600&family=Inter:wght@400;500&display=swap",
+            "totalBytes": 1890
+          },
+          {
+            "totalBytes": 1189,
+            "url": "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,300,0,0&display=swap",
+            "wastedMs": 751
+          }
+        ]
+      }
+    },
+    "third-parties-insight": {
+      "id": "third-parties-insight",
+      "title": "3rd parties",
+      "description": "3rd party code can significantly impact load performance. [Reduce and defer loading of 3rd party code](https://developer.chrome.com/docs/performance/insights/third-parties) to prioritize your page's content.",
+      "score": 1,
+      "scoreDisplayMode": "informative",
+      "details": {
+        "items": [
+          {
+            "transferSize": 127101,
+            "mainThreadTime": 101.7080000191927,
+            "subItems": {
+              "items": [
+                {
+                  "mainThreadTime": 101.7080000191927,
+                  "transferSize": 0,
+                  "url": "https://cdn.tailwindcss.com/"
+                },
+                {
+                  "url": "https://cdn.tailwindcss.com/3.4.17",
+                  "transferSize": 127101,
+                  "mainThreadTime": 0
+                }
+              ],
+              "type": "subitems"
+            },
+            "entity": "tailwindcss.com"
+          },
+          {
+            "entity": "Cloudflare CDN",
+            "subItems": {
+              "type": "subitems",
+              "items": [
+                {
+                  "mainThreadTime": 75.20500000938773,
+                  "url": "https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js",
+                  "transferSize": 26498
+                },
+                {
+                  "url": "https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js",
+                  "transferSize": 16887,
+                  "mainThreadTime": 21.471000019460917
+                }
+              ]
+            },
+            "mainThreadTime": 96.67600002884865,
+            "transferSize": 43385
+          },
+          {
+            "transferSize": 541627,
+            "subItems": {
+              "type": "subitems",
+              "items": [
+                {
+                  "mainThreadTime": 0,
+                  "transferSize": 347581,
+                  "url": "https://fonts.gstatic.com/s/materialsymbolsoutlined/v354/kJF1BvYX7BgnkSrUwT8OhrdQw4oELdPIeeII9v6oDMzByHX9rA6RzaxHMPdY43zj-jCxv3fzvRNU22ZXGJpEpjC_1v-p_4MrImHCIJIZrDDxHOejbdhzrA.woff2"
+                },
+                {
+                  "url": "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7W0Q5nw.woff2",
+                  "transferSize": 49244,
+                  "mainThreadTime": 0
+                },
+                {
+                  "mainThreadTime": 0,
+                  "transferSize": 40116,
+                  "url": "https://fonts.gstatic.com/s/cormorantgaramond/v21/co3ZmX5slCNuHLi8bLeY9MK7whWMhyjYrEtImSqn7B6D.woff2"
+                },
+                {
+                  "transferSize": 38587,
+                  "url": "https://fonts.gstatic.com/s/cormorantgaramond/v21/co3bmX5slCNuHLi8bLeY9MK7whWMhyjYqXtKky2F7g.woff2",
+                  "mainThreadTime": 0
+                },
+                {
+                  "mainThreadTime": 0,
+                  "url": "https://fonts.gstatic.com/s/montserrat/v31/JTUSjIg1_i6t8kCHKm459WlhyyTh89Y.woff2",
+                  "transferSize": 36320
+                },
+                {
+                  "url": "https://fonts.gstatic.com/s/cinzel/v26/8vIJ7ww63mVu7gt79mT7PkRXMw.woff2",
+                  "transferSize": 26700,
+                  "mainThreadTime": 0
+                },
+                {
+                  "transferSize": 1890,
+                  "url": "https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Montserrat:wght@400;500;600&family=Inter:wght@400;500&display=swap",
+                  "mainThreadTime": 0
+                },
+                {
+                  "mainThreadTime": 0,
+                  "transferSize": 1189,
+                  "url": "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,300,0,0&display=swap"
+                }
+              ]
+            },
+            "entity": "Google Fonts",
+            "mainThreadTime": 0
+          }
+        ],
+        "isEntityGrouped": true,
+        "type": "table",
+        "headings": [
+          {
+            "label": "3rd party",
+            "subItemsHeading": {
+              "valueType": "url",
+              "key": "url"
+            },
+            "valueType": "text",
+            "key": "entity"
+          },
+          {
+            "label": "Transfer size",
+            "subItemsHeading": {
+              "key": "transferSize"
+            },
+            "granularity": 1,
+            "key": "transferSize",
+            "valueType": "bytes"
+          },
+          {
+            "key": "mainThreadTime",
+            "granularity": 1,
+            "subItemsHeading": {
+              "key": "mainThreadTime"
+            },
+            "label": "Main thread time",
+            "valueType": "ms"
+          }
+        ]
+      }
+    },
+    "viewport-insight": {
+      "id": "viewport-insight",
+      "title": "Optimize viewport for mobile",
+      "description": "Tap interactions may be [delayed by up to 300 ms](https://developer.chrome.com/docs/performance/insights/viewport) if the viewport is not optimized for mobile.",
+      "score": 1,
+      "scoreDisplayMode": "numeric",
+      "metricSavings": {
+        "INP": 0
+      },
+      "details": {
+        "headings": [
+          {
+            "key": "node",
+            "valueType": "node"
+          }
+        ],
+        "type": "table",
+        "items": [
+          {
+            "node": {
+              "type": "node",
+              "selector": "head > meta",
+              "path": "1,HTML,0,HEAD,1,META",
+              "lhId": "page-7-META",
+              "boundingRect": {
+                "height": 0,
+                "left": 0,
+                "bottom": 0,
+                "width": 0,
+                "right": 0,
+                "top": 0
+              },
+              "nodeLabel": "head > meta",
+              "snippet": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">"
+            }
+          }
+        ]
+      }
+    },
+    "interactive": {
+      "id": "interactive",
+      "title": "Time to Interactive",
+      "description": "Time to Interactive is the amount of time it takes for the page to become fully interactive. [Learn more about the Time to Interactive metric](https://developer.chrome.com/docs/lighthouse/performance/interactive/).",
+      "score": 0.53,
+      "scoreDisplayMode": "numeric",
+      "displayValue": "6.9 s",
+      "numericValue": 6936.29531718719,
+      "numericUnit": "millisecond"
+    },
+    "max-potential-fid": {
+      "id": "max-potential-fid",
+      "title": "Max Potential First Input Delay",
+      "description": "The maximum potential First Input Delay that your users could experience is the duration of the longest task. [Learn more about the Maximum Potential First Input Delay metric](https://developer.chrome.com/docs/lighthouse/performance/lighthouse-max-potential-fid/).",
+      "score": 1,
+      "scoreDisplayMode": "numeric",
+      "displayValue": "20 ms",
+      "numericValue": 16,
+      "numericUnit": "millisecond"
+    },
+    "unminified-css": {
+      "id": "unminified-css",
+      "title": "Minify CSS",
+      "description": "Minifying CSS files can reduce network payload sizes. [Learn how to minify CSS](https://developer.chrome.com/docs/lighthouse/performance/unminified-css/).",
+      "score": 0,
+      "scoreDisplayMode": "metricSavings",
+      "displayValue": "Est savings of 3 KiB",
+      "metricSavings": {
+        "LCP": 150,
+        "FCP": 0
+      },
+      "details": {
+        "overallSavingsMs": 150,
+        "sortedBy": [
+          "wastedBytes"
+        ],
+        "headings": [
+          {
+            "label": "URL",
+            "valueType": "url",
+            "key": "url"
+          },
+          {
+            "label": "Transfer Size",
+            "key": "totalBytes",
+            "valueType": "bytes"
+          },
+          {
+            "label": "Est Savings",
+            "valueType": "bytes",
+            "key": "wastedBytes"
+          }
+        ],
+        "overallSavingsBytes": 2741,
+        "items": [
+          {
+            "wastedPercent": 20.615587194469587,
+            "wastedBytes": 2741,
+            "totalBytes": 13298,
+            "url": "https://nejmadvocacia.com.br/assets/css/styles.css?v=25"
+          }
+        ],
+        "type": "opportunity",
+        "debugData": {
+          "type": "debugdata",
+          "metricSavings": {
+            "LCP": 150,
+            "FCP": 0
+          }
+        }
+      },
+      "numericValue": 150,
+      "numericUnit": "millisecond"
+    },
+    "unminified-javascript": {
+      "id": "unminified-javascript",
+      "title": "Minify JavaScript",
+      "description": "Minifying JavaScript files can reduce payload sizes and script parse time. [Learn how to minify JavaScript](https://developer.chrome.com/docs/lighthouse/performance/unminified-javascript/).",
+      "score": 0.5,
+      "scoreDisplayMode": "metricSavings",
+      "displayValue": "Est savings of 4 KiB",
+      "metricSavings": {
+        "LCP": 0,
+        "FCP": 0
+      },
+      "details": {
+        "headings": [
+          {
+            "valueType": "url",
+            "key": "url",
+            "label": "URL"
+          },
+          {
+            "valueType": "bytes",
+            "key": "totalBytes",
+            "label": "Transfer Size"
+          },
+          {
+            "label": "Est Savings",
+            "valueType": "bytes",
+            "key": "wastedBytes"
+          }
+        ],
+        "sortedBy": [
+          "wastedBytes"
+        ],
+        "overallSavingsMs": 0,
+        "debugData": {
+          "metricSavings": {
+            "LCP": 0,
+            "FCP": 0
+          },
+          "type": "debugdata"
+        },
+        "type": "opportunity",
+        "items": [
+          {
+            "wastedPercent": 38.313815995669145,
+            "wastedBytes": 3665,
+            "totalBytes": 9566,
+            "url": "https://nejmadvocacia.com.br/assets/js/main.js?v=23"
+          }
+        ],
+        "overallSavingsBytes": 3665
+      },
+      "warnings": [],
+      "numericValue": 0,
+      "numericUnit": "millisecond"
+    },
+    "unused-css-rules": {
+      "id": "unused-css-rules",
+      "title": "Reduce unused CSS",
+      "description": "Reduce unused rules from stylesheets and defer CSS not used for above-the-fold content to decrease bytes consumed by network activity. [Learn how to reduce unused CSS](https://developer.chrome.com/docs/lighthouse/performance/unused-css-rules/).",
+      "score": 1,
+      "scoreDisplayMode": "metricSavings",
+      "metricSavings": {
+        "LCP": 0,
+        "FCP": 0
+      },
+      "details": {
+        "overallSavingsMs": 0,
+        "sortedBy": [
+          "wastedBytes"
+        ],
+        "headings": [],
+        "overallSavingsBytes": 0,
+        "items": [],
+        "type": "opportunity",
+        "debugData": {
+          "metricSavings": {
+            "LCP": 0,
+            "FCP": 0
+          },
+          "type": "debugdata"
+        }
+      },
+      "numericValue": 0,
+      "numericUnit": "millisecond"
+    },
+    "unused-javascript": {
+      "id": "unused-javascript",
+      "title": "Reduce unused JavaScript",
+      "description": "Reduce unused JavaScript and defer loading scripts until they are required to decrease bytes consumed by network activity. [Learn how to reduce unused JavaScript](https://developer.chrome.com/docs/lighthouse/performance/unused-javascript/).",
+      "score": 0.5,
+      "scoreDisplayMode": "metricSavings",
+      "displayValue": "Est savings of 42 KiB",
+      "metricSavings": {
+        "LCP": 0,
+        "FCP": 0
+      },
+      "details": {
+        "overallSavingsMs": 0,
+        "sortedBy": [
+          "wastedBytes"
+        ],
+        "headings": [
+          {
+            "valueType": "url",
+            "key": "url",
+            "label": "URL",
+            "subItemsHeading": {
+              "valueType": "code",
+              "key": "source"
+            }
+          },
+          {
+            "valueType": "bytes",
+            "key": "totalBytes",
+            "label": "Transfer Size",
+            "subItemsHeading": {
+              "key": "sourceBytes"
+            }
+          },
+          {
+            "valueType": "bytes",
+            "key": "wastedBytes",
+            "subItemsHeading": {
+              "key": "sourceWastedBytes"
+            },
+            "label": "Est Savings"
+          }
+        ],
+        "overallSavingsBytes": 43235,
+        "items": [
+          {
+            "wastedPercent": 34.239919072674994,
+            "wastedBytes": 43235,
+            "totalBytes": 126270,
+            "url": "https://cdn.tailwindcss.com/"
+          }
+        ],
+        "debugData": {
+          "metricSavings": {
+            "LCP": 0,
+            "FCP": 0
+          },
+          "type": "debugdata"
+        },
+        "type": "opportunity"
+      },
+      "numericValue": 0,
+      "numericUnit": "millisecond"
+    },
+    "total-byte-weight": {
+      "id": "total-byte-weight",
+      "title": "Avoids enormous network payloads",
+      "description": "Large network payloads cost users real money and are highly correlated with long load times. [Learn how to reduce payload sizes](https://developer.chrome.com/docs/lighthouse/performance/total-byte-weight/).",
+      "score": 1,
+      "scoreDisplayMode": "metricSavings",
+      "displayValue": "Total size was 975 KiB",
+      "details": {
+        "sortedBy": [
+          "totalBytes"
+        ],
+        "headings": [
+          {
+            "label": "URL",
+            "valueType": "url",
+            "key": "url"
+          },
+          {
+            "label": "Transfer Size",
+            "valueType": "bytes",
+            "key": "totalBytes"
+          }
+        ],
+        "type": "table",
+        "items": [
+          {
+            "url": "https://fonts.gstatic.com/s/materialsymbolsoutlined/v354/kJF1BvYX7BgnkSrUwT8OhrdQw4oELdPIeeII9v6oDMzByHX9rA6RzaxHMPdY43zj-jCxv3fzvRNU22ZXGJpEpjC_1v-p_4MrImHCIJIZrDDxHOejbdhzrA.woff2",
+            "totalBytes": 347581
+          },
+          {
+            "totalBytes": 232967,
+            "url": "https://nejmadvocacia.com.br/assets/images/logo-full.png"
+          },
+          {
+            "url": "https://cdn.tailwindcss.com/3.4.17",
+            "totalBytes": 127101
+          },
+          {
+            "totalBytes": 49244,
+            "url": "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7W0Q5nw.woff2"
+          },
+          {
+            "totalBytes": 40116,
+            "url": "https://fonts.gstatic.com/s/cormorantgaramond/v21/co3ZmX5slCNuHLi8bLeY9MK7whWMhyjYrEtImSqn7B6D.woff2"
+          },
+          {
+            "totalBytes": 38587,
+            "url": "https://fonts.gstatic.com/s/cormorantgaramond/v21/co3bmX5slCNuHLi8bLeY9MK7whWMhyjYqXtKky2F7g.woff2"
+          },
+          {
+            "totalBytes": 36320,
+            "url": "https://fonts.gstatic.com/s/montserrat/v31/JTUSjIg1_i6t8kCHKm459WlhyyTh89Y.woff2"
+          },
+          {
+            "url": "https://fonts.gstatic.com/s/cinzel/v26/8vIJ7ww63mVu7gt79mT7PkRXMw.woff2",
+            "totalBytes": 26700
+          },
+          {
+            "totalBytes": 26498,
+            "url": "https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"
+          },
+          {
+            "url": "https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js",
+            "totalBytes": 16887
+          }
+        ]
+      },
+      "numericValue": 998422,
+      "numericUnit": "byte"
+    },
+    "user-timings": {
+      "id": "user-timings",
+      "title": "User Timing marks and measures",
+      "description": "Consider instrumenting your app with the User Timing API to measure your app's real-world performance during key user experiences. [Learn more about User Timing marks](https://developer.chrome.com/docs/lighthouse/performance/user-timings/).",
+      "score": null,
+      "scoreDisplayMode": "notApplicable",
+      "details": {
+        "headings": [
+          {
+            "label": "Name",
+            "valueType": "text",
+            "key": "name"
+          },
+          {
+            "label": "Type",
+            "valueType": "text",
+            "key": "timingType"
+          },
+          {
+            "label": "Start Time",
+            "granularity": 0.01,
+            "valueType": "ms",
+            "key": "startTime"
+          },
+          {
+            "valueType": "ms",
+            "key": "duration",
+            "granularity": 0.01,
+            "label": "Duration"
+          }
+        ],
+        "type": "table",
+        "items": []
+      }
+    },
+    "bootup-time": {
+      "id": "bootup-time",
+      "title": "JavaScript execution time",
+      "description": "Consider reducing the time spent parsing, compiling, and executing JS. You may find delivering smaller JS payloads helps with this. [Learn how to reduce Javascript execution time](https://developer.chrome.com/docs/lighthouse/performance/bootup-time/).",
+      "score": 1,
+      "scoreDisplayMode": "metricSavings",
+      "displayValue": "0.5 s",
+      "metricSavings": {
+        "TBT": 0
+      },
+      "details": {
+        "type": "table",
+        "items": [
+          {
+            "url": "https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js",
+            "scripting": 114.1380000000003,
+            "total": 512.5044000000007,
+            "scriptParseCompile": 10.039200000000001
+          },
+          {
+            "url": "https://nejmadvocacia.com.br/",
+            "scriptParseCompile": 0.8999999999999999,
+            "scripting": 218.11800000000088,
+            "total": 411.38400000000075
+          },
+          {
+            "total": 165.3828,
+            "scripting": 76.13640000000002,
+            "scriptParseCompile": 2.5907999999999998,
+            "url": "https://nejmadvocacia.com.br/assets/js/main.js?v=23"
+          },
+          {
+            "scriptParseCompile": 4.0644,
+            "scripting": 26.813999999999986,
+            "total": 139.8216,
+            "url": "https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"
+          },
+          {
+            "scriptParseCompile": 43.199999999999996,
+            "total": 93.95400000000001,
+            "scripting": 50.62200000000001,
+            "url": "https://cdn.tailwindcss.com/"
+          },
+          {
+            "url": "Unattributable",
+            "scriptParseCompile": 0,
+            "scripting": 2.4696000000000002,
+            "total": 57.57840000000018
+          }
+        ],
+        "headings": [
+          {
+            "valueType": "url",
+            "key": "url",
+            "label": "URL"
+          },
+          {
+            "label": "Total CPU Time",
+            "valueType": "ms",
+            "key": "total",
+            "granularity": 1
+          },
+          {
+            "label": "Script Evaluation",
+            "key": "scripting",
+            "valueType": "ms",
+            "granularity": 1
+          },
+          {
+            "granularity": 1,
+            "key": "scriptParseCompile",
+            "valueType": "ms",
+            "label": "Script Parse"
+          }
+        ],
+        "sortedBy": [
+          "total"
+        ],
+        "summary": {
+          "wastedMs": 549.0924000000012
+        }
+      },
+      "numericValue": 549.0924000000012,
+      "numericUnit": "millisecond"
+    },
+    "mainthread-work-breakdown": {
+      "id": "mainthread-work-breakdown",
+      "title": "Minimizes main-thread work",
+      "description": "Consider reducing the time spent parsing, compiling and executing JS. You may find delivering smaller JS payloads helps with this. [Learn how to minimize main-thread work](https://developer.chrome.com/docs/lighthouse/performance/mainthread-work-breakdown/)",
+      "score": 1,
+      "scoreDisplayMode": "metricSavings",
+      "displayValue": "1.5 s",
+      "metricSavings": {
+        "TBT": 0
+      },
+      "details": {
+        "sortedBy": [
+          "duration"
+        ],
+        "headings": [
+          {
+            "valueType": "text",
+            "key": "groupLabel",
+            "label": "Category"
+          },
+          {
+            "valueType": "ms",
+            "key": "duration",
+            "granularity": 1,
+            "label": "Time Spent"
+          }
+        ],
+        "type": "table",
+        "items": [
+          {
+            "group": "scriptEvaluation",
+            "groupLabel": "Script Evaluation",
+            "duration": 551.0699999999971
+          },
+          {
+            "groupLabel": "Other",
+            "group": "other",
+            "duration": 380.0999999999967
+          },
+          {
+            "group": "styleLayout",
+            "groupLabel": "Style & Layout",
+            "duration": 295.3260000000005
+          },
+          {
+            "groupLabel": "Rendering",
+            "group": "paintCompositeRender",
+            "duration": 134.93880000000027
+          },
+          {
+            "duration": 63.63960000000001,
+            "group": "scriptParseCompile",
+            "groupLabel": "Script Parsing & Compilation"
+          },
+          {
+            "duration": 22.387199999999993,
+            "groupLabel": "Garbage Collection",
+            "group": "garbageCollection"
+          },
+          {
+            "duration": 10.967999999999998,
+            "group": "parseHTML",
+            "groupLabel": "Parse HTML & CSS"
+          }
+        ]
+      },
+      "numericValue": 1458.4295999999945,
+      "numericUnit": "millisecond"
+    },
+    "long-tasks": {
+      "id": "long-tasks",
+      "title": "Avoid long main-thread tasks",
+      "description": "Lists the longest tasks on the main thread, useful for identifying worst contributors to input delay. [Learn how to avoid long main-thread tasks](https://web.dev/articles/optimize-long-tasks)",
+      "score": 1,
+      "scoreDisplayMode": "informative",
+      "displayValue": "4 long tasks found",
+      "metricSavings": {
+        "TBT": 0
+      },
+      "details": {
+        "headings": [
+          {
+            "valueType": "url",
+            "key": "url",
+            "label": "URL"
+          },
+          {
+            "label": "Start Time",
+            "granularity": 1,
+            "valueType": "ms",
+            "key": "startTime"
+          },
+          {
+            "granularity": 1,
+            "valueType": "ms",
+            "key": "duration",
+            "label": "Duration"
+          }
+        ],
+        "sortedBy": [
+          "duration"
+        ],
+        "type": "table",
+        "debugData": {
+          "tasks": [
+            {
+              "scriptEvaluation": 0,
+              "urlIndex": 0,
+              "duration": 232,
+              "parseHTML": 0,
+              "other": 232,
+              "startTime": 1659.1
+            },
+            {
+              "other": 93,
+              "startTime": 5066.5,
+              "duration": 93,
+              "urlIndex": 1,
+              "scriptEvaluation": 0
+            },
+            {
+              "other": 85,
+              "startTime": 1574.1,
+              "duration": 85,
+              "urlIndex": 2,
+              "scriptEvaluation": 0
+            },
+            {
+              "duration": 52,
+              "urlIndex": 3,
+              "scriptEvaluation": 0,
+              "other": 52,
+              "startTime": 2449.1
+            }
+          ],
+          "type": "debugdata",
+          "urls": [
+            "https://nejmadvocacia.com.br/",
+            "https://nejmadvocacia.com.br/assets/js/main.js?v=23",
+            "https://cdn.tailwindcss.com/",
+            "https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"
+          ]
+        },
+        "skipSumming": [
+          "startTime"
+        ],
+        "items": [
+          {
+            "startTime": 1659.1423171871907,
+            "duration": 232,
+            "url": "https://nejmadvocacia.com.br/"
+          },
+          {
+            "duration": 93,
+            "url": "https://nejmadvocacia.com.br/assets/js/main.js?v=23",
+            "startTime": 5066.51106338382
+          },
+          {
+            "startTime": 1574.1423171871907,
+            "url": "https://cdn.tailwindcss.com/",
+            "duration": 85
+          },
+          {
+            "duration": 52,
+            "url": "https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js",
+            "startTime": 2449.1054947386133
+          }
+        ]
+      }
+    },
+    "non-composited-animations": {
+      "id": "non-composited-animations",
+      "title": "Avoid non-composited animations",
+      "description": "Animations which are not composited can be janky and increase CLS. [Learn how to avoid non-composited animations](https://developer.chrome.com/docs/lighthouse/performance/non-composited-animations/)",
+      "score": 1,
+      "scoreDisplayMode": "informative",
+      "displayValue": "1 animated element found",
+      "metricSavings": {
+        "CLS": 0
+      },
+      "details": {
+        "headings": [
+          {
+            "subItemsHeading": {
+              "valueType": "text",
+              "key": "failureReason"
+            },
+            "label": "Element",
+            "valueType": "node",
+            "key": "node"
+          },
+          {
+            "valueType": "text",
+            "key": null,
+            "subItemsHeading": {
+              "valueType": "text",
+              "key": "animation"
+            },
+            "label": "Name"
+          }
+        ],
+        "type": "table",
+        "items": [
+          {
+            "subItems": {
+              "type": "subitems",
+              "items": [
+                {
+                  "animation": "heroEyebrowDotPulse",
+                  "failureReason": "Unsupported CSS Property: box-shadow"
+                }
+              ]
+            },
+            "node": {
+              "type": "node",
+              "selector": "div.flex > div.flex > span.eyebrow > span.eyebrow-dot",
+              "path": "1,HTML,1,BODY,4,MAIN,1,SECTION,2,DIV,0,DIV,1,DIV,0,SPAN,0,SPAN",
+              "lhId": "page-2-SPAN",
+              "boundingRect": {
+                "height": 6,
+                "left": 43,
+                "bottom": 147,
+                "width": 6,
+                "right": 49,
+                "top": 141
+              },
+              "nodeLabel": "div.flex > div.flex > span.eyebrow > span.eyebrow-dot",
+              "snippet": "<span class=\"eyebrow-dot\" aria-hidden=\"true\">"
+            }
+          }
+        ]
+      }
+    },
+    "unsized-images": {
+      "id": "unsized-images",
+      "title": "Image elements do not have explicit `width` and `height`",
+      "description": "Set an explicit width and height on image elements to reduce layout shifts and improve CLS. [Learn how to set image dimensions](https://web.dev/articles/optimize-cls#images_without_dimensions)",
+      "score": 0.5,
+      "scoreDisplayMode": "metricSavings",
+      "metricSavings": {
+        "CLS": 0
+      },
+      "details": {
+        "items": [
+          {
+            "node": {
+              "boundingRect": {
+                "height": 44,
+                "left": 24,
+                "bottom": 60,
+                "width": 118,
+                "right": 142,
+                "top": 16
+              },
+              "lhId": "1-0-IMG",
+              "selector": "div.w-full > div.header-inner > a.header-logo > img.h-11",
+              "path": "1,HTML,1,BODY,1,HEADER,0,DIV,0,DIV,0,A,0,IMG",
+              "type": "node",
+              "snippet": "<img src=\"assets/images/logo-full.png\" alt=\"Edmundo Nejm Jr. Advocacia\" class=\"h-11 sm:h-12 w-auto -my-1\">",
+              "nodeLabel": "Edmundo Nejm Jr. Advocacia"
+            },
+            "url": "https://nejmadvocacia.com.br/assets/images/logo-full.png"
+          },
+          {
+            "node": {
+              "type": "node",
+              "lhId": "1-1-IMG",
+              "boundingRect": {
+                "left": 96,
+                "bottom": 9018,
+                "height": 82,
+                "width": 220,
+                "right": 316,
+                "top": 8935
+              },
+              "selector": "div.mx-auto > div.grid > div.footer-brand > img.footer-logo",
+              "path": "1,HTML,1,BODY,6,FOOTER,0,DIV,0,DIV,0,DIV,0,IMG",
+              "snippet": "<img src=\"assets/images/logo-full.png\" alt=\"Edmundo Nejm Jr. Advocacia\" class=\"footer-logo\">",
+              "nodeLabel": "Edmundo Nejm Jr. Advocacia"
+            },
+            "url": "https://nejmadvocacia.com.br/assets/images/logo-full.png"
+          }
+        ],
+        "headings": [
+          {
+            "valueType": "node",
+            "key": "node"
+          },
+          {
+            "valueType": "url",
+            "key": "url",
+            "label": "URL"
+          }
+        ],
+        "type": "table"
+      }
+    },
+    "network-requests": {
+      "id": "network-requests",
+      "title": "Network Requests",
+      "description": "Lists the network requests that were made during page load.",
+      "score": 1,
+      "scoreDisplayMode": "informative",
+      "details": {
+        "headings": [
+          {
+            "valueType": "url",
+            "key": "url",
+            "label": "URL"
+          },
+          {
+            "valueType": "text",
+            "key": "protocol",
+            "label": "Protocol"
+          },
+          {
+            "granularity": 1,
+            "valueType": "ms",
+            "key": "networkRequestTime",
+            "label": "Network Request Time"
+          },
+          {
+            "label": "Network End Time",
+            "valueType": "ms",
+            "key": "networkEndTime",
+            "granularity": 1
+          },
+          {
+            "granularity": 1,
+            "key": "transferSize",
+            "label": "Transfer Size",
+            "valueType": "bytes",
+            "displayUnit": "kb"
+          },
+          {
+            "valueType": "bytes",
+            "displayUnit": "kb",
+            "key": "resourceSize",
+            "granularity": 1,
+            "label": "Resource Size"
+          },
+          {
+            "valueType": "text",
+            "key": "statusCode",
+            "label": "Status Code"
+          },
+          {
+            "valueType": "text",
+            "key": "mimeType",
+            "label": "MIME Type"
+          },
+          {
+            "label": "Resource Type",
+            "valueType": "text",
+            "key": "resourceType"
+          }
+        ],
+        "type": "table",
+        "debugData": {
+          "initiators": [
+            {
+              "columnNumber": 227,
+              "type": "parser",
+              "url": "https://nejmadvocacia.com.br/",
+              "lineNumber": 21
+            },
+            {
+              "url": "https://nejmadvocacia.com.br/",
+              "columnNumber": 143,
+              "type": "parser",
+              "lineNumber": 22
+            },
+            {
+              "url": "https://nejmadvocacia.com.br/",
+              "type": "parser",
+              "columnNumber": 44,
+              "lineNumber": 24
+            },
+            {
+              "columnNumber": 59,
+              "type": "parser",
+              "url": "https://nejmadvocacia.com.br/",
+              "lineNumber": 95
+            },
+            {
+              "url": "https://nejmadvocacia.com.br/",
+              "columnNumber": 116,
+              "type": "parser",
+              "lineNumber": 104
+            },
+            {
+              "url": "https://nejmadvocacia.com.br/",
+              "columnNumber": 85,
+              "type": "parser",
+              "lineNumber": 617
+            },
+            {
+              "lineNumber": 618,
+              "columnNumber": 94,
+              "type": "parser",
+              "url": "https://nejmadvocacia.com.br/"
+            },
+            {
+              "columnNumber": 49,
+              "type": "parser",
+              "url": "https://nejmadvocacia.com.br/",
+              "lineNumber": 620
+            },
+            {
+              "type": "parser",
+              "columnNumber": 45,
+              "url": "https://nejmadvocacia.com.br/",
+              "lineNumber": 622
+            },
+            {
+              "lineNumber": 623,
+              "columnNumber": 51,
+              "type": "parser",
+              "url": "https://nejmadvocacia.com.br/"
+            },
+            {
+              "url": "https://nejmadvocacia.com.br/",
+              "type": "parser",
+              "columnNumber": 45,
+              "lineNumber": 624
+            },
+            {
+              "columnNumber": 74,
+              "type": "parser",
+              "url": "https://nejmadvocacia.com.br/",
+              "lineNumber": 18
+            },
+            {
+              "url": "https://nejmadvocacia.com.br/",
+              "columnNumber": 67,
+              "type": "parser",
+              "lineNumber": 19
+            },
+            {
+              "lineNumber": 24,
+              "type": "parser",
+              "columnNumber": 44,
+              "url": "https://nejmadvocacia.com.br/"
+            },
+            {
+              "url": "https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Montserrat:wght@400;500;600&family=Inter:wght@400;500&display=swap",
+              "type": "parser"
+            },
+            {
+              "url": "https://nejmadvocacia.com.br/assets/css/styles.css?v=25",
+              "type": "parser"
+            },
+            {
+              "url": "https://nejmadvocacia.com.br/assets/css/styles.css?v=25",
+              "type": "parser"
+            },
+            {
+              "type": "parser",
+              "url": "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,300,0,0&display=swap"
+            },
+            {
+              "url": "https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Montserrat:wght@400;500;600&family=Inter:wght@400;500&display=swap",
+              "type": "parser"
+            },
+            {
+              "url": "https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Montserrat:wght@400;500;600&family=Inter:wght@400;500&display=swap",
+              "type": "parser"
+            },
+            {
+              "url": "https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Montserrat:wght@400;500;600&family=Inter:wght@400;500&display=swap",
+              "type": "parser"
+            },
+            {
+              "type": "parser",
+              "url": "https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Montserrat:wght@400;500;600&family=Inter:wght@400;500&display=swap"
+            }
+          ],
+          "type": "debugdata",
+          "networkStartTimeTs": 26738043664
+        },
+        "items": [
+          {
+            "priority": "VeryHigh",
+            "transferSize": 10678,
+            "resourceSize": 41995,
+            "finished": true,
+            "url": "https://nejmadvocacia.com.br/",
+            "experimentalFromMainFrame": true,
+            "statusCode": 200,
+            "resourceType": "Document",
+            "entity": "nejmadvocacia.com.br",
+            "rendererStartTime": 0,
+            "networkRequestTime": 1.1359999999403954,
+            "cache": "none",
+            "mimeType": "text/html",
+            "networkEndTime": 405.6030000001192,
+            "sessionTargetType": "page",
+            "protocol": "h2"
+          },
+          {
+            "mimeType": "text/css",
+            "sessionTargetType": "page",
+            "networkEndTime": 431.7799999974668,
+            "protocol": "h2",
+            "resourceType": "Stylesheet",
+            "statusCode": 200,
+            "entity": "Google Fonts",
+            "rendererStartTime": 419.070000000298,
+            "networkRequestTime": 420.1009999997914,
+            "cache": "none",
+            "priority": "VeryHigh",
+            "transferSize": 1890,
+            "resourceSize": 20642,
+            "finished": true,
+            "url": "https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Montserrat:wght@400;500;600&family=Inter:wght@400;500&display=swap",
+            "experimentalFromMainFrame": true
+          },
+          {
+            "mimeType": "text/css",
+            "protocol": "h2",
+            "networkEndTime": 429.3179999999702,
+            "sessionTargetType": "page",
+            "networkRequestTime": 420.2179999984801,
+            "cache": "none",
+            "entity": "Google Fonts",
+            "resourceType": "Stylesheet",
+            "statusCode": 200,
+            "rendererStartTime": 419.47399999946356,
+            "finished": true,
+            "resourceSize": 724,
+            "experimentalFromMainFrame": true,
+            "url": "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,300,0,0&display=swap",
+            "priority": "VeryHigh",
+            "transferSize": 1189
+          },
+          {
+            "rendererStartTime": 419.6109999977052,
+            "entity": "tailwindcss.com",
+            "statusCode": 302,
+            "cache": "none",
+            "networkRequestTime": 420.3720000013709,
+            "transferSize": 713,
+            "priority": "High",
+            "experimentalFromMainFrame": true,
+            "url": "https://cdn.tailwindcss.com/",
+            "finished": true,
+            "resourceSize": 0,
+            "protocol": "http/1.1",
+            "sessionTargetType": "page",
+            "networkEndTime": 461.58799999952316,
+            "mimeType": "text/plain"
+          },
+          {
+            "cache": "none",
+            "networkRequestTime": 420.4670000001788,
+            "rendererStartTime": 419.7399999983609,
+            "resourceType": "Stylesheet",
+            "statusCode": 200,
+            "entity": "nejmadvocacia.com.br",
+            "url": "https://nejmadvocacia.com.br/assets/css/styles.css?v=25",
+            "experimentalFromMainFrame": true,
+            "resourceSize": 60755,
+            "finished": true,
+            "transferSize": 13298,
+            "priority": "VeryHigh",
+            "networkEndTime": 1014.1510000005364,
+            "sessionTargetType": "page",
+            "protocol": "h2",
+            "mimeType": "text/css"
+          },
+          {
+            "protocol": "h2",
+            "networkEndTime": 1286.247000001371,
+            "sessionTargetType": "page",
+            "mimeType": "image/png",
+            "cache": "none",
+            "networkRequestTime": 420.5540000014007,
+            "rendererStartTime": 419.86800000071526,
+            "entity": "nejmadvocacia.com.br",
+            "resourceType": "Image",
+            "statusCode": 200,
+            "experimentalFromMainFrame": true,
+            "url": "https://nejmadvocacia.com.br/assets/images/logo-full.png",
+            "finished": true,
+            "resourceSize": 232152,
+            "transferSize": 232967,
+            "priority": "High"
+          },
+          {
+            "networkEndTime": 601.4599999971688,
+            "sessionTargetType": "page",
+            "protocol": "h2",
+            "mimeType": "application/javascript",
+            "cache": "none",
+            "networkRequestTime": 577.3740000016987,
+            "rendererStartTime": 420.07200000062585,
+            "statusCode": 200,
+            "resourceType": "Script",
+            "entity": "Cloudflare CDN",
+            "url": "https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js",
+            "experimentalFromMainFrame": true,
+            "resourceSize": 72214,
+            "finished": true,
+            "transferSize": 26498,
+            "priority": "Low"
+          },
+          {
+            "protocol": "h2",
+            "networkEndTime": 599.332999996841,
+            "sessionTargetType": "page",
+            "mimeType": "application/javascript",
+            "cache": "none",
+            "networkRequestTime": 577.5029999986291,
+            "rendererStartTime": 420.179999999702,
+            "entity": "Cloudflare CDN",
+            "statusCode": 200,
+            "resourceType": "Script",
+            "experimentalFromMainFrame": true,
+            "url": "https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js",
+            "finished": true,
+            "resourceSize": 43380,
+            "transferSize": 16887,
+            "priority": "Low"
+          },
+          {
+            "protocol": "h2",
+            "networkEndTime": 830.1599999964237,
+            "sessionTargetType": "page",
+            "mimeType": "application/javascript",
+            "cache": "none",
+            "networkRequestTime": 577.6569999977946,
+            "rendererStartTime": 420.27299999818206,
+            "entity": "nejmadvocacia.com.br",
+            "resourceType": "Script",
+            "statusCode": 200,
+            "experimentalFromMainFrame": true,
+            "url": "https://nejmadvocacia.com.br/assets/js/i18n.core.js?v=2",
+            "finished": true,
+            "resourceSize": 13091,
+            "transferSize": 4613,
+            "priority": "Low"
+          },
+          {
+            "sessionTargetType": "page",
+            "networkEndTime": 992.2949999980628,
+            "protocol": "h2",
+            "mimeType": "application/javascript",
+            "cache": "none",
+            "networkRequestTime": 577.8519999980927,
+            "rendererStartTime": 420.3920000009239,
+            "resourceType": "Script",
+            "statusCode": 200,
+            "entity": "nejmadvocacia.com.br",
+            "url": "https://nejmadvocacia.com.br/assets/js/posts.js?v=1",
+            "experimentalFromMainFrame": true,
+            "resourceSize": 10119,
+            "finished": true,
+            "transferSize": 4659,
+            "priority": "Low"
+          },
+          {
+            "mimeType": "application/javascript",
+            "protocol": "h2",
+            "sessionTargetType": "page",
+            "networkEndTime": 722.1429999992251,
+            "networkRequestTime": 577.9139999970794,
+            "cache": "none",
+            "entity": "nejmadvocacia.com.br",
+            "resourceType": "Script",
+            "statusCode": 200,
+            "rendererStartTime": 420.5029999986291,
+            "finished": true,
+            "resourceSize": 8604,
+            "experimentalFromMainFrame": true,
+            "url": "https://nejmadvocacia.com.br/assets/js/blog-render.js?v=2",
+            "priority": "Low",
+            "transferSize": 3652
+          },
+          {
+            "protocol": "h2",
+            "sessionTargetType": "page",
+            "networkEndTime": 992.8130000010133,
+            "mimeType": "application/javascript",
+            "experimentalFromMainFrame": true,
+            "url": "https://nejmadvocacia.com.br/assets/js/main.js?v=23",
+            "finished": true,
+            "resourceSize": 35102,
+            "transferSize": 10558,
+            "priority": "Low",
+            "cache": "none",
+            "networkRequestTime": 578.1299999989569,
+            "rendererStartTime": 420.58500000089407,
+            "entity": "nejmadvocacia.com.br",
+            "resourceType": "Script",
+            "statusCode": 200
+          },
+          {
+            "transferSize": 2220,
+            "priority": "VeryLow",
+            "experimentalFromMainFrame": true,
+            "url": "https://nejmadvocacia.com.br/assets/js/i18n.en.chrome.js?v=2",
+            "finished": true,
+            "resourceSize": 0,
+            "rendererStartTime": 422.35999999940395,
+            "entity": "nejmadvocacia.com.br",
+            "resourceType": "Other",
+            "statusCode": 200,
+            "cache": "none",
+            "networkRequestTime": 578.2740000002086,
+            "protocol": "h2",
+            "sessionTargetType": "page",
+            "networkEndTime": 961.8459999971092,
+            "mimeType": "application/javascript"
+          },
+          {
+            "cache": "none",
+            "networkRequestTime": 578.3469999991357,
+            "rendererStartTime": 422.5210000015795,
+            "entity": "nejmadvocacia.com.br",
+            "resourceType": "Other",
+            "statusCode": 200,
+            "experimentalFromMainFrame": true,
+            "url": "https://nejmadvocacia.com.br/assets/js/i18n.en.js?v=6",
+            "finished": true,
+            "resourceSize": 0,
+            "transferSize": 2951,
+            "priority": "VeryLow",
+            "protocol": "h2",
+            "networkEndTime": 708.3009999990463,
+            "sessionTargetType": "page",
+            "mimeType": "application/javascript"
+          },
+          {
+            "mimeType": "text/javascript",
+            "protocol": "h2",
+            "networkEndTime": 500.13699999824166,
+            "sessionTargetType": "page",
+            "finished": true,
+            "resourceSize": 407279,
+            "experimentalFromMainFrame": true,
+            "url": "https://cdn.tailwindcss.com/3.4.17",
+            "priority": "High",
+            "transferSize": 127101,
+            "networkRequestTime": 462.0819999985397,
+            "cache": "none",
+            "entity": "tailwindcss.com",
+            "statusCode": 200,
+            "resourceType": "Script",
+            "rendererStartTime": 461.58799999952316
+          },
+          {
+            "resourceSize": 48432,
+            "finished": true,
+            "url": "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7W0Q5nw.woff2",
+            "experimentalFromMainFrame": true,
+            "priority": "VeryHigh",
+            "transferSize": 49244,
+            "networkRequestTime": 1047.3559999987483,
+            "cache": "none",
+            "statusCode": 200,
+            "resourceType": "Font",
+            "entity": "Google Fonts",
+            "rendererStartTime": 1046.6809999980032,
+            "mimeType": "font/woff2",
+            "networkEndTime": 1053.6539999991655,
+            "sessionTargetType": "page",
+            "protocol": "h2"
+          },
+          {
+            "mimeType": "image/svg+xml",
+            "protocol": "data",
+            "sessionTargetType": "page",
+            "networkEndTime": 1058.0789999999106,
+            "priority": "Low",
+            "transferSize": 0,
+            "finished": true,
+            "resourceSize": 1128,
+            "experimentalFromMainFrame": true,
+            "url": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%2…",
+            "resourceType": "Image",
+            "statusCode": 200,
+            "rendererStartTime": 1057.807999998331,
+            "networkRequestTime": 1057.807999998331,
+            "cache": "memory"
+          },
+          {
+            "protocol": "data",
+            "sessionTargetType": "page",
+            "networkEndTime": 1060.6559999994934,
+            "mimeType": "image/svg+xml",
+            "experimentalFromMainFrame": true,
+            "url": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter i…",
+            "finished": true,
+            "resourceSize": 238,
+            "transferSize": 0,
+            "priority": "Low",
+            "cache": "memory",
+            "networkRequestTime": 1060.4759999997914,
+            "rendererStartTime": 1060.4759999997914,
+            "resourceType": "Image",
+            "statusCode": 200
+          },
+          {
+            "finished": true,
+            "resourceSize": 346768,
+            "experimentalFromMainFrame": true,
+            "url": "https://fonts.gstatic.com/s/materialsymbolsoutlined/v354/kJF1BvYX7BgnkSrUwT8OhrdQw4oELdPIeeII9v6oDMzByHX9rA6RzaxHMPdY43zj-jCxv3fzvRNU22ZXGJpEpjC_1v-p_4MrImHCIJIZrDDxHOejbdhzrA.woff2",
+            "priority": "VeryHigh",
+            "transferSize": 347581,
+            "networkRequestTime": 1061.5159999988973,
+            "cache": "none",
+            "entity": "Google Fonts",
+            "resourceType": "Font",
+            "statusCode": 200,
+            "rendererStartTime": 1060.9010000005364,
+            "mimeType": "font/woff2",
+            "protocol": "h2",
+            "sessionTargetType": "page",
+            "networkEndTime": 1071.890000000596
+          },
+          {
+            "experimentalFromMainFrame": true,
+            "url": "https://fonts.gstatic.com/s/montserrat/v31/JTUSjIg1_i6t8kCHKm459WlhyyTh89Y.woff2",
+            "finished": true,
+            "resourceSize": 35508,
+            "transferSize": 36320,
+            "priority": "VeryHigh",
+            "cache": "none",
+            "networkRequestTime": 1061.6579999998212,
+            "rendererStartTime": 1061.112999998033,
+            "entity": "Google Fonts",
+            "statusCode": 200,
+            "resourceType": "Font",
+            "protocol": "h2",
+            "sessionTargetType": "page",
+            "networkEndTime": 1068.6469999998808,
+            "mimeType": "font/woff2"
+          },
+          {
+            "mimeType": "font/woff2",
+            "networkEndTime": 1068.8940000012517,
+            "sessionTargetType": "page",
+            "protocol": "h2",
+            "resourceSize": 25888,
+            "finished": true,
+            "url": "https://fonts.gstatic.com/s/cinzel/v26/8vIJ7ww63mVu7gt79mT7PkRXMw.woff2",
+            "experimentalFromMainFrame": true,
+            "priority": "VeryHigh",
+            "transferSize": 26700,
+            "networkRequestTime": 1061.7809999994934,
+            "cache": "none",
+            "statusCode": 200,
+            "resourceType": "Font",
+            "entity": "Google Fonts",
+            "rendererStartTime": 1061.265000000596
+          },
+          {
+            "networkEndTime": 1068.257999997586,
+            "sessionTargetType": "page",
+            "protocol": "h2",
+            "mimeType": "font/woff2",
+            "transferSize": 38587,
+            "priority": "VeryHigh",
+            "url": "https://fonts.gstatic.com/s/cormorantgaramond/v21/co3bmX5slCNuHLi8bLeY9MK7whWMhyjYqXtKky2F7g.woff2",
+            "experimentalFromMainFrame": true,
+            "resourceSize": 37776,
+            "finished": true,
+            "rendererStartTime": 1061.4239999987185,
+            "resourceType": "Font",
+            "statusCode": 200,
+            "entity": "Google Fonts",
+            "cache": "none",
+            "networkRequestTime": 1061.879999998957
+          },
+          {
+            "protocol": "h2",
+            "networkEndTime": 1070.1820000000298,
+            "sessionTargetType": "page",
+            "mimeType": "font/woff2",
+            "rendererStartTime": 1061.8969999998808,
+            "entity": "Google Fonts",
+            "resourceType": "Font",
+            "statusCode": 200,
+            "cache": "none",
+            "networkRequestTime": 1062.4629999995232,
+            "transferSize": 40116,
+            "priority": "VeryHigh",
+            "experimentalFromMainFrame": true,
+            "url": "https://fonts.gstatic.com/s/cormorantgaramond/v21/co3ZmX5slCNuHLi8bLeY9MK7whWMhyjYrEtImSqn7B6D.woff2",
+            "finished": true,
+            "resourceSize": 39304
+          }
+        ]
+      }
+    },
+    "network-rtt": {
+      "id": "network-rtt",
+      "title": "Network Round Trip Times",
+      "description": "Network round trip times (RTT) have a large impact on performance. If the RTT to an origin is high, it's an indication that servers closer to the user could improve performance. [Learn more about the Round Trip Time](https://hpbn.co/primer-on-latency-and-bandwidth/).",
+      "score": 1,
+      "scoreDisplayMode": "informative",
+      "displayValue": "10 ms",
+      "details": {
+        "type": "table",
+        "sortedBy": [
+          "rtt"
+        ],
+        "headings": [
+          {
+            "valueType": "text",
+            "key": "origin",
+            "label": "URL"
+          },
+          {
+            "label": "Time Spent",
+            "valueType": "ms",
+            "key": "rtt",
+            "granularity": 1
+          }
+        ],
+        "items": [
+          {
+            "rtt": 6.848999999999999,
+            "origin": "https://cdn.tailwindcss.com"
+          },
+          {
+            "rtt": 3.0334575,
+            "origin": "https://nejmadvocacia.com.br"
+          },
+          {
+            "rtt": 0.8999999999999999,
+            "origin": "https://fonts.googleapis.com"
+          },
+          {
+            "rtt": 0.001692540470133061,
+            "origin": "https://cdnjs.cloudflare.com"
+          },
+          {
+            "rtt": 0.0008425521348397044,
+            "origin": "https://fonts.gstatic.com"
+          }
+        ]
+      },
+      "numericValue": 6.848999999999999,
+      "numericUnit": "millisecond"
+    },
+    "network-server-latency": {
+      "id": "network-server-latency",
+      "title": "Server Backend Latencies",
+      "description": "Server latencies can impact web performance. If the server latency of an origin is high, it's an indication the server is overloaded or has poor backend performance. [Learn more about server response time](https://hpbn.co/primer-on-web-performance/#analyzing-the-resource-waterfall).",
+      "score": 1,
+      "scoreDisplayMode": "informative",
+      "displayValue": "20 ms",
+      "details": {
+        "sortedBy": [
+          "serverResponseTime"
+        ],
+        "headings": [
+          {
+            "valueType": "text",
+            "key": "origin",
+            "label": "URL"
+          },
+          {
+            "granularity": 1,
+            "valueType": "ms",
+            "key": "serverResponseTime",
+            "label": "Time Spent"
+          }
+        ],
+        "type": "table",
+        "items": [
+          {
+            "serverResponseTime": 22.5,
+            "origin": "https://nejmadvocacia.com.br"
+          },
+          {
+            "origin": "https://cdn.tailwindcss.com",
+            "serverResponseTime": 6
+          },
+          {
+            "serverResponseTime": 1.5,
+            "origin": "https://cdnjs.cloudflare.com"
+          },
+          {
+            "origin": "https://fonts.googleapis.com",
+            "serverResponseTime": 1
+          },
+          {
+            "serverResponseTime": 1,
+            "origin": "https://fonts.gstatic.com"
+          }
+        ]
+      },
+      "numericValue": 22.5,
+      "numericUnit": "millisecond"
+    },
+    "main-thread-tasks": {
+      "id": "main-thread-tasks",
+      "title": "Tasks",
+      "description": "Lists the toplevel main thread tasks that executed during page load.",
+      "score": 1,
+      "scoreDisplayMode": "informative",
+      "details": {
+        "headings": [
+          {
+            "label": "Start Time",
+            "granularity": 1,
+            "valueType": "ms",
+            "key": "startTime"
+          },
+          {
+            "valueType": "ms",
+            "key": "duration",
+            "granularity": 1,
+            "label": "End Time"
+          }
+        ],
+        "type": "table",
+        "items": [
+          {
+            "startTime": 408.43,
+            "duration": 13.105
+          },
+          {
+            "duration": 70.748,
+            "startTime": 503.362
+          },
+          {
+            "duration": 193.271,
+            "startTime": 574.211
+          },
+          {
+            "startTime": 1016.905,
+            "duration": 14.668
+          },
+          {
+            "duration": 86.576,
+            "startTime": 1031.585
+          },
+          {
+            "duration": 32.965,
+            "startTime": 1124.26
+          },
+          {
+            "duration": 26.024,
+            "startTime": 1158.148
+          },
+          {
+            "duration": 155.584,
+            "startTime": 1184.181
+          },
+          {
+            "startTime": 1341.788,
+            "duration": 5.162
+          },
+          {
+            "duration": 28.477,
+            "startTime": 1537.742
+          },
+          {
+            "duration": 8.745,
+            "startTime": 2578.214
+          },
+          {
+            "startTime": 2937.038,
+            "duration": 5.516
+          },
+          {
+            "duration": 5.151,
+            "startTime": 3103.78
+          },
+          {
+            "duration": 5.23,
+            "startTime": 3137.912
+          },
+          {
+            "duration": 5.636,
+            "startTime": 3203.725
+          },
+          {
+            "duration": 5.782,
+            "startTime": 3220.404
+          },
+          {
+            "duration": 5.061,
+            "startTime": 3237.036
+          },
+          {
+            "duration": 7.827,
+            "startTime": 3803.784
+          },
+          {
+            "startTime": 4503.731,
+            "duration": 5.207
+          },
+          {
+            "duration": 40.321,
+            "startTime": 4587.068
+          },
+          {
+            "duration": 5.236,
+            "startTime": 4635.284
+          },
+          {
+            "startTime": 4651.163,
+            "duration": 5.006
+          }
+        ]
+      }
+    },
+    "diagnostics": {
+      "id": "diagnostics",
+      "title": "Diagnostics",
+      "description": "Collection of useful page vitals.",
+      "score": 1,
+      "scoreDisplayMode": "informative",
+      "details": {
+        "type": "debugdata",
+        "items": [
+          {
+            "numStylesheets": 3,
+            "numTasksOver25ms": 8,
+            "numTasks": 1248,
+            "maxRtt": 6.848999999999999,
+            "throughput": 69405846329.41306,
+            "numTasksOver10ms": 10,
+            "numScripts": 7,
+            "numTasksOver50ms": 4,
+            "numRequests": 23,
+            "numTasksOver500ms": 0,
+            "maxServerLatency": 22.5,
+            "rtt": 0.0008425521348397044,
+            "numTasksOver100ms": 2,
+            "totalByteWeight": 998422,
+            "totalTaskTime": 1215.3580000000065,
+            "mainDocumentTransferSize": 10678,
+            "numFonts": 6
+          }
+        ]
+      }
+    },
+    "metrics": {
+      "id": "metrics",
+      "title": "Metrics",
+      "description": "Collects all available metrics.",
+      "score": 1,
+      "scoreDisplayMode": "informative",
+      "details": {
+        "type": "debugdata",
+        "items": [
+          {
+            "observedFirstContentfulPaintTs": 26740621515,
+            "observedSpeedIndexTs": 26740877462,
+            "observedFirstVisualChangeTs": 26740621517,
+            "interactive": 6936,
+            "observedCumulativeLayoutShiftMainFrame": 0,
+            "observedFirstContentfulPaintAllFrames": 2578,
+            "observedDomContentLoaded": 1340,
+            "observedLargestContentfulPaintAllFramesTs": 26741579347,
+            "observedTraceEndTs": 26742951653,
+            "observedLargestContentfulPaintTs": 26741579347,
+            "observedFirstPaintTs": 26740621515,
+            "cumulativeLayoutShift": 0,
+            "maxPotentialFID": 16,
+            "totalBlockingTime": 0,
+            "speedIndex": 6202,
+            "observedCumulativeLayoutShift": 0,
+            "timeToFirstByte": 623,
+            "largestContentfulPaint": 6936,
+            "observedLoad": 1346,
+            "observedLastVisualChangeTs": 26742946517,
+            "observedNavigationStart": 0,
+            "observedTimeOrigin": 0,
+            "observedDomContentLoadedTs": 26739383124,
+            "observedLoadTs": 26739389928,
+            "observedLargestContentfulPaint": 3536,
+            "observedSpeedIndex": 2834,
+            "observedTimeOriginTs": 26738043517,
+            "firstContentfulPaint": 5586,
+            "observedFirstContentfulPaint": 2578,
+            "observedFirstVisualChange": 2578,
+            "observedNavigationStartTs": 26738043517,
+            "cumulativeLayoutShiftMainFrame": 0,
+            "observedFirstContentfulPaintAllFramesTs": 26740621515,
+            "observedTraceEnd": 4908,
+            "observedLastVisualChange": 4903,
+            "observedFirstPaint": 2578,
+            "observedLargestContentfulPaintAllFrames": 3536
+          },
+          {
+            "lcpInvalidated": false
+          }
+        ]
+      },
+      "numericValue": 6936,
+      "numericUnit": "millisecond"
+    },
+    "screenshot-thumbnails": {
+      "id": "screenshot-thumbnails",
+      "title": "Screenshot Thumbnails",
+      "description": "This is what the load of your site looked like.",
+      "score": 1,
+      "scoreDisplayMode": "informative",
+      "details": {
+        "scale": 4903,
+        "type": "filmstrip",
+        "items": [
+          {
+            "timestamp": 26738656392,
+            "timing": 613,
+            "data": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAHyAPoDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAQBCP/EABgQAQEBAQEAAAAAAAAAAAAAAAABEVEx/8QAFAEBAAAAAAAAAAAAAAAAAAAAAP/EABQRAQAAAAAAAAAAAAAAAAAAAAD/2gAMAwEAAhEDEQA/AOqQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA2dhs7AA2dhs7AA2dhs7AA2dhs7AA2dhs7AA2dhs7AA2dhs7AA2dhs7AA2dhs7AA2dhs7AA2dhs7AA2dhs7AA2dhs7AA2dhs7AA2dhs7AA2dgCMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGz2KwB//Z"
+          },
+          {
+            "timing": 1226,
+            "data": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAHyAPoDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAQBCP/EABgQAQEBAQEAAAAAAAAAAAAAAAABEVEx/8QAFAEBAAAAAAAAAAAAAAAAAAAAAP/EABQRAQAAAAAAAAAAAAAAAAAAAAD/2gAMAwEAAhEDEQA/AOqQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA2dhs7AA2dhs7AA2dhs7AA2dhs7AA2dhs7AA2dhs7AA2dhs7AA2dhs7AA2dhs7AA2dhs7AA2dhs7AA2dhs7AA2dhs7AA2dhs7AA2dhs7AA2dgCMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGz2KwB//Z",
+            "timestamp": 26739269267
+          },
+          {
+            "data": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAHyAPoDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAQBCP/EABgQAQEBAQEAAAAAAAAAAAAAAAABEVEx/8QAFAEBAAAAAAAAAAAAAAAAAAAAAP/EABQRAQAAAAAAAAAAAAAAAAAAAAD/2gAMAwEAAhEDEQA/AOqQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA2dhs7AA2dhs7AA2dhs7AA2dhs7AA2dhs7AA2dhs7AA2dhs7AA2dhs7AA2dhs7AA2dhs7AA2dhs7AA2dhs7AA2dhs7AA2dhs7AA2dhs7AA2dgCMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGz2KwB//Z",
+            "timing": 1839,
+            "timestamp": 26739882142
+          },
+          {
+            "timestamp": 26740495017,
+            "data": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAHyAPoDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAQBCP/EABgQAQEBAQEAAAAAAAAAAAAAAAABEVEx/8QAFAEBAAAAAAAAAAAAAAAAAAAAAP/EABQRAQAAAAAAAAAAAAAAAAAAAAD/2gAMAwEAAhEDEQA/AOqQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA2dhs7AA2dhs7AA2dhs7AA2dhs7AA2dhs7AA2dhs7AA2dhs7AA2dhs7AA2dhs7AA2dhs7AA2dhs7AA2dhs7AA2dhs7AA2dhs7AA2dhs7AA2dgCMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGz2KwB//Z",
+            "timing": 2452
+          },
+          {
+            "data": "data:image/jpeg;base64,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",
+            "timing": 3064,
+            "timestamp": 26741107892
+          },
+          {
+            "timestamp": 26741720767,
+            "data": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAHyAPoDASIAAhEBAxEB/8QAHAABAQACAwEBAAAAAAAAAAAAAAECBAMFBgcI/8QARxAAAQMCBAMFBgQEAwYEBwAAAQACAwQRBRIhMQZRcRMUIjJBB0JhgZGTF1JW0RYjVaEVU5IIYrHB4fAkM2NyJTVDV4Ki0v/EABkBAQEBAQEBAAAAAAAAAAAAAAABAgMEBf/EACURAQACAQQCAgIDAQAAAAAAAAABEQISEyFRAzEUQVKRBKHhIv/aAAwDAQACEQMRAD8A+wIiLkgiIgIiICIiAiIgIiICIiAiIgIiICIiAoUKoVQRFEFUulksgqKWRBVNlbogIpsl1BURDqEVp4hHO91OYNmyXeL2uLH/AJ2WmYsVaHlj2F2e4D3aEBzjy9RlH/evNPLX07iWwidnwOv/AH8itb+IYYzaqp6iEjcuboFuMZn0xOcR7ZRQ4q2SMSSteywzOBAOme+lvW7PoqYMVs1pmaSA4ZwbejcpIt1utT/HsJL7uxCVp7TPZzXctttlDj2Csy3xUjLffN6/JXby6Tdx7j9u0poqwNlE77kx5dDu651HIbLTipMUidGO8CSNro7knxFgDswPxuRr62WqeIcJcG9lXVEtm5LRRudfXewG65m4jJUPDqOhxF/iBu4CNugt7x2Tbn7N3GfTZDMV7drmyR9gS27XeYDPrbq0/wBhzWTxWMrzIHWp+0Pgc6xcMoGnzXJGMSnsZjBSM/Kz+Y76mwH0K24aZkRzXc+T1e83P/T5LMxTUTbmGyIiy0IiICIiAiIgIUUQUIUUVR8xxzGsZqJairgrDTU0ELqhkUFRG27A7w3Dmklxa11x6Ejlr7fhmvqK6imbW9mammmML3RuBDtA4G40vlcL29brzGM+zmnqsRfUUD6CGOV7nysqKBsxu5zXOs64O7Tve2Y2NtF63h/B6XA8NbR0bQGZnSOIaG5nONybAADoBYBUctJiUFXVS08Ql7WK/aBzCMhvoCeZ3Hw1W6llbIjWxF7Y6Cpe6qFG1sbiag5bRaebxaab66Lwv+K0n/3Opv8AVRf/AMr6EWggg6g+hXH2EP8AlR/6QivMcMVtPUYi5kPGcONuyE92Yaa428X8sA6fTVerCwZFGw3YxrTzAssioKiBEBF5b8QeEv1Bh/3U/EHhL9QYf91KV6lCAdwvLfiDwl+oMP8Aup+IPCX6gw/7qUPSPpoHnxwxu6tCxFHTA3FPED/7AvO/iDwl+oMP+6n4g8JfqDD/ALqcpUPTtY1os1oA+AWS8t+IPCX6gw/7qfiDwl+oMP8AupSvUovLfiDwl+oMP+6n4g8JfqDD/upQ9Si8t+IPCX6gw/7qfiDwl+oMP+6lD1KLy34g8JfqDD/up+IPCX6gw/7qUPUovLfiDwl+oMP+6n4g8JfqDD/upQ9Si8t+IPCX6gw/7qfiDwl+oMP+6lD1JQLyx9oPCX6gw/7qD2gcJ/1+g+4lJL1BVXlvxA4T/r+H/dV/j/hP+v0H3FalLeoVC8uOP+FP6/QfdV/j/hT+vUH3EqS4enReY/j/AIU/r1B9xP4+4U/r1B9xWpS4enReY/j7hT+vUH3E/j/hT+v0H3FKkuHpkXmDx/wpf/5/QfcU/j/hP+v0H3EqVt6covMHj/hP+v0H3VP4/wCFP6/h/wB0KVI/Hh8xUVd5j1UXRsVURAREQFRuoq3dBEREBFVEBERAVGxUVGxQRAiBBVkFisgtQxLILJYeqyWmJZBZDZYhUbBahiWQVWKt1bYmAqFFCpKxCKFUqKNwxciFS6jbB3mPVRV3mPVRc3URFlkdbYoMUWXZu5FXI7kgwVG6yyO5FGsdfYoMEWeR3IqZHcigxRZZHcimR3IoMUWXZu5FOzdyKDFVux6LLs3cigY6x0OyDFRZZHcihjfyKCBVAx3IrLI7kVWZFkNlAx3IrIMcPQrTEwLL3QoGO5FZZHZRoVWJhLpdXK7kUyu5FW0pLqLLI7kVCx3JCmJKhVII3CxKjUQiiFFLbiGLvMeqir/Meqiw6OSEak8lvmhl7mKnTs7231XXxuynXYrZ7d5i7PtPBvbNp9FvGcedTn5IzmtEuyw3BZK+CN7ZmxmR7mtDmm1hbUn01dYcyth3Dr2NY59TGGmLtTpqB4fj/vgdQV0gkeGZBKQ297Z9LqtlkabtlIvyeubo7U4J5Wipb2hJ8OQ6WYHu+gO3NR+CvjiqJXTNyx5A0ZbFxc3Nax2I0v1XVCRwcHCSxBuCHeqybK/xASmztSM+6DvjwrNGJXTVlMyNjrB17g+XX4DxD6Fcc3DckAcZqiNoZHneANQbgW35k/6SuiLyRYvuN7ZlkJpBe0xF9D4905Hbnh2ptM4PYWRwmbN6OsCco+Nmn6LkPDNT2UL2ysJkDSRY+G4B+gF7/wDtK6N0r3G7pSTzL07R2UgyaHcZk5G7X4XLRl+c5ss7oBYHUttr/cLZkwTs6uphfVRgU7Mz36WvmtYa6n9l1Jlfly9qcpN7Z9Lo+V0hu+TMfi66DuouHKmalE0UkbyQD2Y82rQR8ruA6lZN4bqDUVMPbxXhEZJ18QcMxI6AEnoujEjhtJ6W83ogebH+Z6W8yDtpsDdBT1Eks4DoCGObkOrtdATa40IuFzv4ZmZTvldUR2ZcuAaSbAkGw3Ju3b4hdGZ5CCDM6xFiM+6gme03EpB5h6DcdhUwxPubHsc7PkzX02udN9B8Pguzh4ZkkZC4VcLRN5Q8Fptpe4Oo0N7chdeeDiHZg8B2982qolf2mftTm3zZ9VUd7T8PTVED5IJmuDZCwAi17Zbnc23P+krBuBTGofEZALTGFhyOIc6wN9tB4hvzXT9q43vKTffxbqiV7QQJSAeT+SsMzDuJsDdFSR1BqGlkhAjGUgk3tqDqNwfXQhYyYQ+KSobJKOzgy5ntaXXzC4tb0sCbrq+3lIN5nG5ufHueadq+xPam7tD49+qrNO8Zw3UPhlc2aISRjxMddt3WBsCdDod/grWcOSUrsjqqF0gD3Fjb3s0OOnPy/wD7BdEZXusHSE20F3bIJXtfnbKQ/wDMH6pylO5bgMjrDt2hwg7w8ZdGiwNtPWxOnwKN4eqcsDnvYwysc/Kdxa3h62cDb/noundPI62aYm213rHtXgH+aRffx7oUwlF2H4LgXJI8WsDfmuG6sy1EKoiizbVK/wAx6rFZP8x6rFRoREQEREBVu6ird/kgiIiAiIgIiICybs7osVkNndEGKIiAhREC6oKlkRKZK+6OqwWV/COqtpS3S6l1LpaUyupdS6XS1pVLqXS6i0XRFUUf5ndVFX+c9VEBERAREQFW7/JRVu6CIiICIiAiFEBVuzuiiyGzuiDFERAREQEREBU+UdVFfdHVBEVUQERECyInqgKqKoK/znqsVk7znqsUBERBVERAVbuoq3dBEREBERAREQFkNndFishs7ogxREQPRERAREQFfdHVRX3QgiIiB6IiICIiAlkRBk7zO6rFV/nPVRBUa0u2BPRF9C9gc0kftRwhkcj2sl7Rr2g2Dh2bjY8xcBSZqB8/MUgYXmN+UGxdbQKBj/yu+i9rxiMZo6Gt73icdRRVtdIzu7aoT5DGbgmxIb5rW3XoeI8UrofYpwbNDWVEcxqqhheyQtJa0kAEj0Clo+UG4NiLI3f5L6RjcMfEfsng4jqWMGLUFd3GacNsaiMtu0u5uF91y8ScKwP9lGAY5Q5TV0jCyua0ahkjnOjcfrb5pqV8xVLSBcg252X0t/CsFJ7EqnFnBrsSkroZHi2scJa4MHzvm6ELZ4uq53+wrgwPlce0qahj9fM1jiGg8wBsmpHyuxtextzQi24svWzVtSfZXS0xmf2H+LStyX0sImEDpck9Svc8b8GUeJ8D8MYjhOUY8MHiqJ6YDWpha0Avbzc31HLompXxrK4C+U26Jkd+U/RfVOPcQqz7H+AA6okvKartDfV/ZvaGXPrYHRbHtaxzFKKHgiopK6eGWbA6eeXI6wkeRcucNiT8UtHyFZMBIdYE6L6N7RMIgxHCeE+JMOp4aeTHI3Q1EUQysFQx2UuA9A7l8Fy+06tfwjjTOGOHZDSQYZDGJ5ohlfUTOaHOe87ncC2wS1fMlbHW3puvonHVHBi3AmAcXwwRQVc8r6CvETQ1skrblslhoCWg3t6rP2D4dQ4txbX0OLRCWhlw2ftW21sMpuPiNwl8WPnABcbNBPRUMcbgNcSPgvsXszwKbhv2zYLBBP3nCq9kklNUN8lTCY3EX+IIFx6EK+xmvravjni4Szyyulw2qlIJvme1zQ09Rc2TUj466KRrM7mODL2zEaXULHgXLXAc7L0GPVmOtwWko8cdUuhleaqDvJcXjdhtfWxI/svZ8cV1VN7FOBRLO93bSVIkufOGSEMvzsNlbV8rV9wdV9N9o/CkNLwPwvjmHhpLaWKlrw33JSwPaT1a7/gscc4Xgwz2LUNebHEZcRa6o01ja6K7G/QtP/5KaoR8zaC4gNBJOwCy7KQODTG/MdhbVbODzy02K0k1PI6OVkrS17TYg3X132jVlSz/AGhaBrJ5WtjqaSNga4jK12S4HwNzdWZV8ZfFIwXfG9o5kWWC/QfEDn0tb7SazH5A/A5c9NRxSvz3qdMuRvukfJfnxImwREVBVRVBXed3VYqv8x6qIC9T7NOIKLhbi6kxnEI6iZlMHFscAbdxLS3Ukiw1XlkUnkeir6vA5GYnND/iE9ZUvLoRLEyOOLM65Js5xJtoNl6TFcUwPEPZtw5gLMXZFWUM0s05fTy5RnJNgQ3Ui6+colD2ePcRUbeEaLhXAjJJRsnNVU1UrchnlOgsPRoHNeswHibC8L4pfheJTxVXDtbhENFUmJ4c0OZECCCPUOuPmvkCrd/kpQ+r4VxDR4twHx3TV1XS0tRWSwy0VPJIGkhh0a0Hk1oC0I54uJfZNhuC0c0TcWwerlk7vI8MM0UlzmYToSCbWXzZE0pT0+M5cP4Ww/BXPZJXGqlq5mRuDhFmaxjWEjTN4SfmF7z2mz4ngGEezfEaTtKepo8MYzPbySAA5HfK+h+K+OLmfHL2DZXuuwm1idR8f7H6K6bJmI9vpvtR4hwviXgfhJ+DwNppIZqptRSM/wDpSvMbjYflJJI+notv2u4FitXDwNTUuHVcs7MBp4ntZE45Xgag8ivlMUDnsY5sjQ5xIa25uSPlZc0dRXytblq5yHOyf+a7Tr8P2Ku3PFM68e3vPaFisWFYHwfw1SyRy1WCMdUVTmOzNbO92csuN8vr1XJ7VsPm4m4gbxRw/BLW0GLRROPYtzmGYNa10bgNjdt/jdfNo4jIHOL2taDYudfUlbFLLV0z5YoKmSCwu8skLRp6myRhPuF1Q91x1OzBPZ5w9wi+RjsRjmkxCujab9i9wIYw/wC9lJuPRb3+zpSzzcZV74onvY3DJ2lwGgLgLC/Mr5gWOlqMvaB7nG5fc/Mm+qyiNRDO6KKV8bibHK4gGymiao1Q+p+xPjCnwXiOiwfidlqaGoc6llk0dRzEFrh8GuvYj0NiuX2Hwzt4z4qqI2vDWYbVRh49HlzcoB5mxt0XyR7CZQBI2Rzz5gTvf1uFlDFLJJI1jrObe+trnl1TRM+knKI5l6PHKHH58BZiPEXemRUzhSU/egRI8uLnkeLWw11+IXpeLozL7GvZ7G0tDnTVgGZwaP8AzT6nQL5kXEkBznEdV6DijieXG6HCcOjgbTYdhkPZU8IOY3OrnuPqSVKbfR8N4lwil4m4mwPHZIqrh+qpYywxSB7TJBE3LlcNNQy30XWwYrDjnsj4obWVlJHiEuKNrYad87GvcLAENaTewH/BfKFfdHVNKU2cMY6TEqVjAXPdKwAD1Nwvp/tUr6Wi9u5ramRwp6SemkkLG5j4A0kAc9F8wwyuqMNroqyjc1lRE7MxxaHZTzsdLrjrKqetqpamrmfNUSuL3yPN3OJ9SVa5V9Sd7QMGn4m4sgxCKpqOGseJfYMAlgkA8Lw0m1x15L5+6XBosHrqYU89RiDp2mmrM2RrYhuCzmV06JEUCIioIiqCu87uqxVd53dVEBERAVU9VmyR7BZj3NHIFEm/obFI8XYx7h8BdURSA6xvGnq0q9vL/mO+Zus2VUwPmHzaP2Wv+WJ1/VOAgjcFLHktjvs35h/pCnfJTuQlY9l59f3/AI4FyuqZHMLCRlLQ21tAAs+9ycmn5n9072/1a36n91YqPUpNz7xYR1DmMDWht2klriNRdYxSvja9rTo8WK5e9u/y4z9f3V74f8mL6H91eO0qfxcMcpY0ts1zSQbOFxdZNmeJHyXBc4HNcaG65O9/+jD9D+6ravQ/yYtuScdnP4uFs7muc5ga0luXwjYI6d5lbIT4xbW29ly97/8ARh+h/dO9n/Jh+h/dOPyOfxcLpSXtcGMaW6gNCyZUSMByGxLsxI5rPvZ/yoh9f3TvbvyM/v8AunHZUzFTi4HuL3OcQASb2GyxWx3t/wCVv1P7q97l9Lf3/dZqO2ry+o/trgG+yyEby0WY46+gXN32bmPohq5i0at3/IP2VrHsvydR+/8AHF2Mtr9lJbnlK41ymolPv26CyxfI948biR8SpOn6XHV9sERFlsREQFVEQV3md1UVf5j1UQEREAIiICrd1FW7oIiIgqiIgIiICyGzuixVbs7ogiIiAiIgIiBAV90dVFfdHVBERVBFVEQEREBERBX+c9VFX+Y9VEBF2GC4TVYzWOpqFgfMI3yWJtfKL2HMnYD1JC0ADroUERZZTfY81MruR+iCKt3SxtexsueGnL4p5M8bOyaHZXus51yBZo9TrfoCg10VII3FlQ11/KfogxRUgjcEKsje8gMY5xIJAAvtqUGKLINNyLFLHkdEGKrdndEDSbaFVoJDrA7IMUVsSbAFMp5FBEWbI3veGMY5zibBoFyVvNw9v+Ay4g+R7ZG1LadseXR12ucTe/pZulveQdciyykbgqZTyPNBFfdHVA0kaAlWxyA2NroMUXPHTufDPIXxs7IB2V7rOdcgeEeu9+i4cp5HX4IIiyyuvaxvyXJNTmNkDg+N/aszgMdct8RFncjpe3IhBwoqATsCVEBFVNUGT/MeqxWT/OeqxQdxhmK/4TTQzYc9zMRbOJXOfCxzWhurMpJJve5Og9NV3dZxJhX/AMQbQU08cNVP3lrDG1pgechcGkO1bdp8LgRbLsV41RSh7c8X0t619OyejqZeyfHUQxNf4mB4Lcj3HI12cGwJsW6CxsMKfiyjjqKaSSlkf2dP2EmUZO0F2HSz/A4ZT422vpdu9/FolQPWHienbQshhjniLqWngcxoGSJ8T2ntma+Zwab7avdquWs4pgq6/iiWR1Y+LEhala8A9i0VDZg0gkgAAEaX3XjlW7/JKHp+KseocTmwp1HFUvbRNex3egM0rTM+QXIJ1s+x2Gmmmg7Wq41jdU4xJTVOIRx1cBZTRtiYzurnTslsC1wuAGuAOh12Gq8EiVA9hxvxRTcQQSMhFVf/ABKoq4xM0WZFIGWYLE2sWk221XZUWPQzUGOPoxVRQQwOljJaCacydnF2bNdBYu1uLgDTRfPVtPpZRHD2Tu17ZnaFkYJLfEW2dpvp6X3CUPYnjaF2JYZXhlRFJFMJauGNrbVBbIXscX3uTbICCPdutGh4kpYqKZ9T36XEZ4JoZXZhkdmAa3W9yA0FtjtuPh5ttDVOimlbTTGOE5ZHBhsw66HlsfosG007i0NhlOYXFmHUJUD10nFFCzEauelNfHE6pZVU0Yyt7BocXOhFnWDT4fEPyDRcjOLaRtfBURMnhpmxNMlFFE1sZlsGuIcHA6gvIdoWl2l14wwTCPtDFIIxu7KbfVGwy3A7J+Z4u0ZTqL+iVA7bC8VhpsOr2PfUxYhLLHNDVQ2LvDnzMJuCAS4G4vq0aLu/4vpoX1IpY6kRPbO6BrrfyDJEIwwa+Voub+tm6Cy8e+nkjgEr8gBe6PIXjOCACbt3A13tbfkVwpQ+jx8RNxqXEKhpqo2UUVXUAlocQySKOBnro6+p6k3XWfxZSVLIhXRVBewTAShrZCCYYo2PIJGZ1o9b28xIXjASAQCQDv8AFctXTy0lQ+CoZklYbObcG30Sh6+n4oopKVsGJzYpUg1PeZJLNzOzj+Yw+LVpLY3W9bG9t1hU8U0jqR8cQrS/uAo2doRe93kuzg3GrttQQS2w0K8aiUPY8G8VQYHS0cM5rC2PEWVUjIgMr4gwtczVwvmuNDpotjBeKsLw7CKSmmpqyrdFUQTubIGho7MyghuulxI07XzNNyRa3hll7o6pUD08GP00FNi8Ek9dXMqIIYad1S0aZJmyWcMxsLNI0vuu2g42pIsV7YR1nd+8VVQ24aXxCaIsETdfKHG+42GgXgESh77D+McPixXD66rGISyU9PTRygBv850bjmzHNcgtNhr6aghadHxPQ0xwy8U8raahNJK1zA0v/wDEOkBa4Ou05XAAjYjYgkLxqJUD0PC2ORYPT1zSZYKmXs3wVUMTJHxOYSctnECzri5Bv4Ruuge7O9zvUm6xVVEVURBX+Z3VRZP8x6rFAREQEREBVu/yUVbv8kEREQF66l4sZBQwwtFUJGYRJhpc19rudM+QO32Ada3wXkUUmLHsMW4qp69mMN7Ccd+fSStJcD44Y3MObmHZibrnqeNGvqsZkgdXRxV0EjYoQ4BtNI+RkhykWuBktfQ6j5+IRKgeuHFjTgUeHy96eG4Y+hN33aXuqO1DrX2As35Lbq+LMNqaR9MaWsyOhni7Z8gdK0yPjeHX9SCwg7Ahx2XhlW7O6JQ9XhuP4fFT0ormVFTOysqJpJXMa55bJEGNfmJuXNcM1jpf1XNDxXFHTz5H1LKw0cUDalrBnkkZPn7RxvcHJ4PU6LxqJQ9vUYpgFUOIp/Ax1bJUPpIpKUB0eaRj2EuFwNA9tgRb4h2nBjFdgc5xOOkbAwTPaaeSOIsLPCwEEFtstw7axG4vey8eiUMpWhkj2B7XhpIDm3s74i6xRFQVPlHVRX3R1QRERAREQEREBVRVAf5z1UWT/OeqxQEREBERAVbuoq3dBEREBERAREQFW7O6KLIbO6f80GKIiAiIgIiICvujqor7o6oIiIgIiICIiAiIgrvO7qosn+Z3VYoCKqBAREQFW7o1pcbNBJWwylkJuS0KxjOXpjLPHH3LWRbXc3fmanc3fmatbeXTO/4+2qi2u5u/O1O5u/O1NvLo3/H21UC2u5u/O1O5u/M1NvLo3/H21VW7O6LZ7m787VRSOs7xN2Tby6N/x9tRFtdzd+Zqdzd+ZqbeXRv+PtqotrubvztTubvzNTby6N/x9tVFtd0d+dqdzd+ZqbeXRv8Aj7aqp8o6rZ7m78zUNI/LoWlNvLo3/H21UWb43R+YWWCxMU6RMTzAiIiiIiAiKoK7zu6qI/zHqogeqIiAso2l7w1u5WPotugb53fJawx1TTn5c9GMy2Yo2xts0dTzWYRc1JTy1U4igaHPIJsSALAEnU/AL28RD5lzlPLgRbDqOdpfaMyBgu50ZD2t6kXCyfQ1DZHMbE6QtY15yAusHNDhf5FLgqWsizkhlja10kb2teLtLmkA9FXU87cmaGQdp5LtPi6c0tKcSq5xRVRe5gpp87bXHZm4vt/wK45YZYQ0yxPYHC7S5pF+iWVLBB6rkMErYRK6J4iOgeWmx+aNhlMLpRG8xDQvDTYfNLKcSq5nUtQ1zGuglDpPICw3d05rJlFUOeGmGRt3hl3MIAJtofqPqlwVLXUW1UUFVTuiEsD2mUXZp5tfRcbqWobnzQSjJ5rsPh68tilwtS4VVsSUVQx8rRE9/ZGzy1pIC10u0mAAk2AusjG8NuWlbUbAxoA39VzOikbEHuY8MOziNCpqa0uscA4EOFwuvqIuyfp5Tsu3qGBpDh6rTq25oHfDVY8mMZY26eHOcMq+nXIgReR9IREQFVEsgr/Meqiyd53dVigIiIBW5QHwOHxutMrlppOzkBOx0K348tOVuXmx1YTEOyW1hlYaGrE7W5nBj2gX/M0i/wDdal7i42KoXsmLh8yJmJdvh2NGlMjpYGzSPN8+jdMtrbH+1llRY22mqjOaUPdaIDxDTI3L6g7rpkWdGMta8obNdVmqMF2loiibGBe+3qtx+LA1rKpsLxJcl4MpINxY5Rbw/Dey6pRXTCapdtLjBNJ3eGN7GAsyuMl3eEuOpsL6u+Vlw1+JOrI5muYR2lQ6cEuvlv7q69VNMQs5TLspcUz0j4hE4SPiZC52e7crbWs22h0Hrz5rKLF3MwruYi1DXMDxbYm5vcX/ALhdWg2KaYNcu4kxpr5mSd3ObK9sji8ZnBwtoQBY/GxXD/ilu7NjjeI4Z+2s6TMXaNFibf7v911iqaINcu0OLAz08xhOeJroz/M3a6+2mh8R16KVeKmahNLHG5kfgALpMzrNzGxNtdXf2XVomiDXLuzjt5zKac5myuljAksASALOFvENPgulB1BRRIxiPSTlM+2+CCAQuZ07jB2QADLg2+IH/VddHK5m2o5LkNQcujbHqppWMlqSLAeu60qk2gf0suUkk3JuVpVst/A3YbqZzpxb8WM55w1Aqp6qrxvpiIiAqoqgP8zuqir/ADnqogIiICBFAg54Z3R6bt5FbTKlh3uCtBVu66Y+TLHhwz8OOXMt/vEfM/RO8R8z9FoAq3W96XP42Le7xHzP0TvEfM/RaN0um9KfGxb3eI+Z+id4j5n6LRul03pPj4t7vEfM/RUTx2Op+i0LrIHQ9E3pPjYtzvEfM/RO8R8z9Fo3S6b0nx8W93iPmfoneI+Z+i0bpdN2T4+Le7xHzP0TvEfM/RaN0um9J8bFvd4j5n6IamMNvqfktC6p8o6pvZLH8bFzS1LnAhgyjn6rWKpUXLLKcvbvhhGMVCKlAiy6CIiCqIiCv8zuqirvMeqiAiIgIURBFk06qKtGvyQEuoiJSooiFKixVQpVW7O6LBZN2d0QoRYohTJFiqhSosUQpldL+EdVFfdHVCmKqWRFEVUQEREBVREFf5ndVFk/zHqsUBERAREQFRuoq3dBEREBERAREQFkNndFism7O6IMUREBERBVERAV90KK+6OqCIiICIiAiIgJZFUB/mPVRV3mPVEEREQEREBVu/yUVbv8kEREQEREFUREBZDZ3RYqjZ3RBEREBERAREQFl7o6rFX3R1QFERAREQFVEQERVAd5j1UVd5j1RtswzXt6oMnMc3LceYXCxynXQ6Ln7cOcCW5SHXBH/fRUzMIePFY7D5dUGvlJI0Ou2iWNr2NltOqGlwIzAa30/wCv7LHt222cfFcA9boNfKdrG6rWuudDsuYzNGxedHanfULKGdjSCQ64Gv06oNYAnYXVDXHZpPyXLTytjBBB3BBCCezLDMPCBpzvdBwgEmwGqZTyOi5RI3tJD4gHXsRuNVyCZoGa7vNe3PT1Qa1jpodUynXQ6fBbIqG/y9D4SLjp81jHM1rCHZi43+dwg4Q0kgW32VykZxa9h6LmdK3MHZnWdfQe6smVDW5tHGwGp3NueqDVsbAkaJY72NlyySB8TW+K4sshM27Dd+lvD6DRBwZXXtlN+Vlcp5HX4LlMwDSGlxOWwcd97rMTNc5xJcPMQetkGvkNr29bfNSx5H6LYbO0ONw4g+vrtZQzN8e/i/tog4Mp00Ou2m6tja3rdbAqGBoAzDXlf0I5rj7QCXOL21tz2QceU3Isbj4KAE200K2I52tyl2a4A1+ZU7Zt2nx6e76IOCx00OuyZXXtY36LYE7QQfEdWkj0FuSjJm5RmzE66/RBwZTyPNRbbqlhJPiAPp8z+61EBPkiIK7zHqoq7zHqrG4NkaSLgEEhBLaqWK55ZWvkY4Xs3f69VTMLAAutltb43ug4CCCQRYjdSy25J2lrwLkuJ3+PzXGZtZCC4EgAIOFVo1PRbHbss8a+K+hRs7Q9xJc4H0I21Bsg1UWwZgNnOc6x8R31WbJ2DU5rm1/jpZBqkWUWy+VrmOaS4XPJa/rpsgiIiAqNj0UVGxQRERAREQEVUQFfdUVPlCCIiICIiAiIgIqogrvMVFT5iogqiqiAqoiAqN1FRugiIiAiIgIiICo2Kio9UEREQVRVRAREQVPRRX0QRERAREQEREBVRLoK7cqKnc9VEBERAREQFRuoqN0EREQEREBERAVGxUVGxQRERAREQEREBX0UV9EEREQEREBERAVUVQDuVEO6ICqiICIiAgRAgIiICKqICIiAr6FRVBEREBERBVERAT0RPRAREQERVBEREBVREBEKICInogIiICqiICqiICIiAiIgIEVHqgiIiAiIgIiICqiICIiCqIiAiIgIiqCIiICIiAiIgIiICqKICIiB6qqIgK3tdFEAoiICIiAiqiAnoiICIiB6IiICIiAiKoBU9ERACIiClT1RED0REQVERBFfREQQKoiCeqBEQEKIgFVEQT0QoiB6KlEQEREAp6oiAoERBUREH//Z",
+            "timing": 3677
+          },
+          {
+            "data": "data:image/jpeg;base64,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",
+            "timing": 4290,
+            "timestamp": 26742333642
+          },
+          {
+            "timing": 4903,
+            "data": "data:image/jpeg;base64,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",
+            "timestamp": 26742946517
+          }
+        ]
+      }
+    },
+    "final-screenshot": {
+      "id": "final-screenshot",
+      "title": "Final Screenshot",
+      "description": "The last screenshot captured of the pageload.",
+      "score": 1,
+      "scoreDisplayMode": "informative",
+      "details": {
+        "data": "data:image/jpeg;base64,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",
+        "timing": 4904,
+        "type": "screenshot",
+        "timestamp": 26742947117
+      }
+    },
+    "script-treemap-data": {
+      "id": "script-treemap-data",
+      "title": "Script Treemap Data",
+      "description": "Used for treemap app",
+      "score": 1,
+      "scoreDisplayMode": "informative",
+      "details": {
+        "type": "treemap-data",
+        "nodes": [
+          {
+            "unusedBytes": 139452,
+            "resourceBytes": 407279,
+            "encodedBytes": 126270,
+            "name": "https://cdn.tailwindcss.com/"
+          },
+          {
+            "children": [
+              {
+                "name": "(inline) tailwind.config…",
+                "unusedBytes": 0,
+                "resourceBytes": 1843
+              },
+              {
+                "resourceBytes": 794,
+                "unusedBytes": 74,
+                "name": "(inline) // Dicionarios …"
+              },
+              {
+                "name": "(inline) window.addEvent…",
+                "unusedBytes": 0,
+                "resourceBytes": 285
+              }
+            ],
+            "name": "https://nejmadvocacia.com.br/",
+            "unusedBytes": 74,
+            "resourceBytes": 2922,
+            "encodedBytes": 673
+          },
+          {
+            "unusedBytes": 30085,
+            "resourceBytes": 72214,
+            "name": "https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js",
+            "encodedBytes": 25427
+          },
+          {
+            "unusedBytes": 21728,
+            "resourceBytes": 43380,
+            "name": "https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js",
+            "encodedBytes": 15816
+          },
+          {
+            "name": "https://nejmadvocacia.com.br/assets/js/i18n.core.js?v=2",
+            "encodedBytes": 3610,
+            "unusedBytes": 6691,
+            "resourceBytes": 13091
+          },
+          {
+            "encodedBytes": 3656,
+            "name": "https://nejmadvocacia.com.br/assets/js/posts.js?v=1",
+            "unusedBytes": 0,
+            "resourceBytes": 9977
+          },
+          {
+            "unusedBytes": 3713,
+            "resourceBytes": 8600,
+            "encodedBytes": 2839,
+            "name": "https://nejmadvocacia.com.br/assets/js/blog-render.js?v=2"
+          },
+          {
+            "unusedBytes": 11454,
+            "resourceBytes": 35097,
+            "encodedBytes": 9566,
+            "name": "https://nejmadvocacia.com.br/assets/js/main.js?v=23"
+          }
+        ]
+      }
+    },
+    "resource-summary": {
+      "id": "resource-summary",
+      "title": "Resources Summary",
+      "description": "Aggregates all network requests and groups them by type",
+      "score": 1,
+      "scoreDisplayMode": "informative",
+      "details": {
+        "headings": [
+          {
+            "label": "Resource Type",
+            "valueType": "text",
+            "key": "label"
+          },
+          {
+            "label": "Requests",
+            "valueType": "numeric",
+            "key": "requestCount"
+          },
+          {
+            "valueType": "bytes",
+            "key": "transferSize",
+            "label": "Transfer Size"
+          }
+        ],
+        "type": "table",
+        "items": [
+          {
+            "requestCount": 21,
+            "resourceType": "total",
+            "label": "Total",
+            "transferSize": 998422
+          },
+          {
+            "requestCount": 6,
+            "resourceType": "font",
+            "label": "Font",
+            "transferSize": 538548
+          },
+          {
+            "resourceType": "image",
+            "requestCount": 1,
+            "label": "Image",
+            "transferSize": 232967
+          },
+          {
+            "transferSize": 193968,
+            "label": "Script",
+            "requestCount": 7,
+            "resourceType": "script"
+          },
+          {
+            "label": "Stylesheet",
+            "transferSize": 16377,
+            "requestCount": 3,
+            "resourceType": "stylesheet"
+          },
+          {
+            "requestCount": 1,
+            "resourceType": "document",
+            "transferSize": 10678,
+            "label": "Document"
+          },
+          {
+            "label": "Other",
+            "transferSize": 5884,
+            "requestCount": 3,
+            "resourceType": "other"
+          },
+          {
+            "requestCount": 0,
+            "resourceType": "media",
+            "transferSize": 0,
+            "label": "Media"
+          },
+          {
+            "requestCount": 12,
+            "resourceType": "third-party",
+            "label": "Third-party",
+            "transferSize": 712826
+          }
+        ]
+      }
+    },
+    "redirects": {
+      "id": "redirects",
+      "title": "Avoid multiple page redirects",
+      "description": "Redirects introduce additional delays before the page can be loaded. [Learn how to avoid page redirects](https://developer.chrome.com/docs/lighthouse/performance/redirects/).",
+      "score": 1,
+      "scoreDisplayMode": "metricSavings",
+      "metricSavings": {
+        "LCP": 0,
+        "FCP": 0
+      },
+      "details": {
+        "overallSavingsMs": 0,
+        "items": [],
+        "headings": [],
+        "type": "opportunity"
+      },
+      "numericValue": 0,
+      "numericUnit": "millisecond"
+    },
+    "server-response-time": {
+      "id": "server-response-time",
+      "title": "Initial server response time was short",
+      "description": "Keep the server response time for the main document short because all other requests depend on it. [Learn more about the Time to First Byte metric](https://developer.chrome.com/docs/lighthouse/performance/time-to-first-byte/).",
+      "score": 1,
+      "scoreDisplayMode": "metricSavings",
+      "displayValue": "Root document took 20 ms",
+      "metricSavings": {
+        "LCP": 0,
+        "FCP": 0
+      },
+      "details": {
+        "overallSavingsMs": 0,
+        "items": [
+          {
+            "responseTime": 20,
+            "url": "https://nejmadvocacia.com.br/"
+          }
+        ],
+        "headings": [
+          {
+            "label": "URL",
+            "valueType": "url",
+            "key": "url"
+          },
+          {
+            "label": "Time Spent",
+            "valueType": "timespanMs",
+            "key": "responseTime"
+          }
+        ],
+        "type": "opportunity"
+      },
+      "numericValue": 20,
+      "numericUnit": "millisecond"
+    },
+    "layout-shifts": {
+      "id": "layout-shifts",
+      "title": "Avoid large layout shifts",
+      "description": "These are the largest layout shifts observed on the page. Each table item represents a single layout shift, and shows the element that shifted the most. Below each item are possible root causes that led to the layout shift. Some of these layout shifts may not be included in the CLS metric value due to [windowing](https://web.dev/articles/cls#what_is_cls). [Learn how to improve CLS](https://web.dev/articles/optimize-cls)",
+      "score": null,
+      "scoreDisplayMode": "notApplicable",
+      "metricSavings": {
+        "CLS": 0
+      },
+      "details": {
+        "headings": [
+          {
+            "valueType": "node",
+            "key": "node",
+            "subItemsHeading": {
+              "key": "extra"
+            },
+            "label": "Element"
+          },
+          {
+            "valueType": "numeric",
+            "subItemsHeading": {
+              "valueType": "text",
+              "key": "cause"
+            },
+            "label": "Layout shift score",
+            "key": "score",
+            "granularity": 0.001
+          }
+        ],
+        "type": "table",
+        "items": []
+      }
+    }
+  }
+}

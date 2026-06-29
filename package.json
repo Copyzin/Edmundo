@@ -1,0 +1,14 @@
+{
+  "name": "edmundo-nejm-advocacia",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Landing estatica - Edmundo Nejm Jr. Advocacia. Tailwind pre-compilado (sem CDN).",
+  "scripts": {
+    "build:css": "tailwindcss -c tailwind.config.js -i tailwind.input.css -o assets/css/tw.css --minify",
+    "watch:css": "tailwindcss -c tailwind.config.js -i tailwind.input.css -o assets/css/tw.css --watch",
+    "serve": "npx serve -l 9123 ."
+  },
+  "devDependencies": {
+    "tailwindcss": "3.4.17"
+  }
+}

@@ -3,6 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Favicons -->
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=1">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=1">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=1">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=1">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#171617">
   <title data-i18n="seo.title">Edmundo Nejm Jr. Advocacia | Direito Empresarial e Operacoes Complexas</title>
   <meta name="description" data-i18n-attr="content:seo.description" content="Assessoria juridica para operacoes societarias e financeiras de alta complexidade: M&A, mercado de capitais, governanca e estruturacao financeira. Av. Paulista, Sao Paulo.">
 
@@ -11,7 +19,6 @@
   <meta property="og:description" data-i18n-attr="content:seo.ogDescription" content="Assessoria juridica para operacoes societarias e financeiras de alta complexidade.">
   <meta property="og:locale" data-i18n-attr="content:seo.ogLocale" content="pt_BR">
   <!-- TODO: og:image 1200x630 quando o cliente enviar -->
-
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
@@ -19,52 +26,12 @@
   <link rel="prefetch" href="assets/js/i18n.en.chrome.js?v=2" as="script">
   <link rel="prefetch" href="assets/js/i18n.en.js?v=6" as="script">
   <!-- TODO: trocar por TT Firs Neue + TT Interphases licenciadas (assets/fonts). Fallbacks abaixo conforme design.md -->
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Montserrat:wght@400;500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,300,0,0&display=swap" rel="stylesheet">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Montserrat:wght@400;500;600&family=Inter:wght@400;500&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Montserrat:wght@400;500;600&family=Inter:wght@400;500&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Montserrat:wght@400;500;600&family=Inter:wght@400;500&display=swap"></noscript>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,300,0,0&icon_names=account_balance,apartment,arrow_forward,expand_more,foundation,groups,handshake,language,link,location_on,photo_camera,trending_up,verified_user&display=swap" rel="stylesheet">
 
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            ink: '#171617',
-            'ink-2': '#1f1e20',
-            graphite: '#404040',
-            legal: '#04576e',
-            'legal-bright': '#0a6a86',
-            ivory: '#e2ebd3',
-            'ivory-dim': '#cdd8ba',
-            paper: '#eef2e6',
-            accent: '#c4081a'
-          },
-          fontFamily: {
-            engrave: ['Cinzel', 'Times New Roman', 'serif'],
-            display: ['"Cormorant Garamond"', 'Cinzel', 'serif'],
-            heading: ['"TT Firs Neue"', 'Montserrat', 'Inter', 'sans-serif'],
-            body: ['"TT Interphases"', 'Inter', 'Montserrat', 'sans-serif']
-          },
-          fontSize: {
-            'display-lg': ['68px', { lineHeight: '1.04', fontWeight: '600' }],
-            'display-mobile': ['40px', { lineHeight: '1.08', fontWeight: '600' }],
-            'headline-md': ['38px', { lineHeight: '1.18', fontWeight: '600' }],
-            'headline-mobile': ['28px', { lineHeight: '1.22', fontWeight: '600' }],
-            'title-sm': ['20px', { lineHeight: '1.4', fontWeight: '600' }],
-            'body-lg': ['18px', { lineHeight: '1.7', fontWeight: '400' }],
-            'body-base': ['16px', { lineHeight: '1.65', fontWeight: '400' }],
-            'label-caps': ['11px', { lineHeight: '1.2', letterSpacing: '0.22em', fontWeight: '500' }],
-            'button-text': ['14px', { lineHeight: '1', letterSpacing: '0.04em', fontWeight: '500' }]
-          },
-          spacing: { '2xs': '4px', xs: '8px', sm: '16px', md: '24px', lg: '32px', xl: '48px', '2xl': '64px', '3xl': '96px' },
-          boxShadow: {
-            soft: '0 24px 70px -28px rgba(23, 22, 23, 0.22)',
-            lift: '0 32px 80px -30px rgba(23, 22, 23, 0.30)'
-          },
-          maxWidth: { content: '74rem' }
-        }
-      }
-    }
-  </script>
+  <link rel="stylesheet" href="/assets/css/tw.css?v=1">
   <!-- i18n bootstrap: roda no parse do head. Seta lang/data-lang cedo e, se a escolha for EN,
        injeta o dicionario SINCRONAMENTE (ja aquecido pelo prefetch) antes do parse do body,
        para o i18n.core.js aplicar EN antes dos splitters de caractere do main.js. -->
