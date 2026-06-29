@@ -1,0 +1,19 @@
+#EDMUNDO FEEDBACKS
+
+adicionar gradiente azul escuro linear nos backgrounds escuros
+
+subtitulo da hero: 
+acessoria em operações complexas, nacionais e internacionais.
+
+sobre o escritorio:
+adicionar card "projetos" em baixo
+
+seção do mapa:
+background claro homogeneo a seção anterior
+
+seçao conteudo:
+adição dos artigos 
+
+
+
+FAQ:

@@ -3,17 +3,21 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Edmundo Nejm Jr. Advocacia | Direito Empresarial e Operacoes Complexas</title>
-  <meta name="description" content="Assessoria juridica para operacoes societarias e financeiras de alta complexidade: M&A, mercado de capitais, governanca e estruturacao financeira. Av. Paulista, Sao Paulo.">
+  <title data-i18n="seo.title">Edmundo Nejm Jr. Advocacia | Direito Empresarial e Operacoes Complexas</title>
+  <meta name="description" data-i18n-attr="content:seo.description" content="Assessoria juridica para operacoes societarias e financeiras de alta complexidade: M&A, mercado de capitais, governanca e estruturacao financeira. Av. Paulista, Sao Paulo.">
 
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Edmundo Nejm Jr. Advocacia">
-  <meta property="og:description" content="Assessoria juridica para operacoes societarias e financeiras de alta complexidade.">
-  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" data-i18n-attr="content:seo.ogTitle" content="Edmundo Nejm Jr. Advocacia">
+  <meta property="og:description" data-i18n-attr="content:seo.ogDescription" content="Assessoria juridica para operacoes societarias e financeiras de alta complexidade.">
+  <meta property="og:locale" data-i18n-attr="content:seo.ogLocale" content="pt_BR">
   <!-- TODO: og:image 1200x630 quando o cliente enviar -->
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- i18n: dicionarios EN (chrome compartilhado + home) pre-buscados no ocioso, fora do caminho critico do visitante PT -->
+  <link rel="prefetch" href="assets/js/i18n.en.chrome.js?v=2" as="script">
+  <link rel="prefetch" href="assets/js/i18n.en.js?v=6" as="script">
   <!-- TODO: trocar por TT Firs Neue + TT Interphases licenciadas (assets/fonts). Fallbacks abaixo conforme design.md -->
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Montserrat:wght@400;500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,300,0,0&display=swap" rel="stylesheet">
@@ -61,6 +65,25 @@
       }
     }
   </script>
+  <!-- i18n bootstrap: roda no parse do head. Seta lang/data-lang cedo e, se a escolha for EN,
+       injeta o dicionario SINCRONAMENTE (ja aquecido pelo prefetch) antes do parse do body,
+       para o i18n.core.js aplicar EN antes dos splitters de caractere do main.js. -->
+  <script>
+    // Dicionarios EN desta pagina: chrome compartilhado + dict da home.
+    window.__I18N_EN_SRCS = ['assets/js/i18n.en.chrome.js?v=2', 'assets/js/i18n.en.js?v=6'];
+    (function () {
+      var KEY = 'enjr.lang', lang;
+      try { lang = localStorage.getItem(KEY); } catch (e) {}
+      if (lang !== 'en') lang = 'pt-BR';
+      document.documentElement.lang = lang;
+      document.documentElement.setAttribute('data-lang', lang);
+      if (lang === 'en') {
+        window.__I18N_EN_SRCS.forEach(function (src) { document.write('<script src="' + src + '"><\/script>'); });
+      }
+    })();
+    // failsafe: garante que nada fique oculto por um guard de i18n caso o core nao carregue
+    window.addEventListener('load', function () { document.documentElement.classList.add('i18n-ready'); });
+  </script>
   <script>
     window.addEventListener('load', function () {
       setTimeout(function () {
@@ -70,7 +93,7 @@
       }, 1200);
     });
   </script>
-  <link rel="stylesheet" href="assets/css/styles.css?v=18">
+  <link rel="stylesheet" href="assets/css/styles.css?v=25">
 </head>
 <body class="bg-paper font-body text-graphite antialiased">
 
@@ -79,30 +102,57 @@
     <div class="w-full px-6 sm:px-10 lg:px-16 xl:px-24">
       <div class="header-inner flex items-center justify-between gap-md py-4">
         <a href="#top" class="header-logo flex items-center gap-3 shrink-0">
-          <img src="assets/images/logo-full.png" alt="Edmundo Nejm Jr. Advocacia" class="h-9 sm:h-10 w-auto">
+          <img src="assets/images/logo-full.png" alt="Edmundo Nejm Jr. Advocacia" class="h-11 sm:h-12 w-auto -my-1">
         </a>
 
         <nav class="hidden lg:flex items-center gap-xl" aria-label="Navegacao principal">
-          <a href="#sobre" class="nav-link">Sobre</a>
-          <a href="#areas" class="nav-link">Areas de atuacao</a>
-          <a href="#metodo" class="nav-link">Metodo</a>
-          <a href="#escritorio" class="nav-link">Escritorio</a>
-          <a href="#blog" class="nav-link">Conteudo</a>
+          <a href="#sobre" class="nav-link" data-i18n="nav.sobre">Sobre</a>
+          <a href="#areas" class="nav-link" data-i18n="nav.areas">Areas de atuacao</a>
+          <a href="#metodo" class="nav-link" data-i18n="nav.metodo">Metodo</a>
+          <a href="#escritorio" class="nav-link" data-i18n="nav.escritorio">Escritorio</a>
+          <a href="#blog" class="nav-link" data-i18n="nav.blog">Conteudo</a>
         </nav>
 
-        <div class="hidden lg:flex items-center">
+        <div class="hidden lg:flex items-center gap-lg">
+          <!-- Seletor de idioma (desktop) -->
+          <div class="lang-switch" data-dropdown="language">
+            <button type="button" class="lang-trigger" aria-haspopup="listbox" aria-expanded="false" aria-label="Selecionar idioma" data-i18n-attr="aria-label:lang.ariaSelect">
+              <span class="material-symbols-outlined lang-globe" aria-hidden="true">language</span>
+              <span class="lang-current">PT</span>
+              <span class="material-symbols-outlined lang-caret" aria-hidden="true">expand_more</span>
+            </button>
+            <ul class="lang-menu" role="listbox" aria-label="Idioma">
+              <li class="lang-option" role="option" data-lang="pt-BR" tabindex="-1" aria-selected="true">Portugues</li>
+              <li class="lang-option" role="option" data-lang="en" tabindex="-1" aria-selected="false">English</li>
+            </ul>
+          </div>
+
           <a href="https://wa.me/5511991864862?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20uma%20orienta%C3%A7%C3%A3o%20jur%C3%ADdica%20e%20entender%20melhor%20como%20funciona%20o%20atendimento."
-             target="_blank" rel="noopener" class="header-cta group">
-            <span>Falar com o escritorio</span>
+             target="_blank" rel="noopener" class="header-cta group" data-i18n-wa>
+            <span data-i18n="cta.header">Falar com o escritorio</span>
             <span class="header-cta-icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg>
             </span>
           </a>
         </div>
 
-        <button id="menuToggle" class="lg:hidden hamburger" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileMenu">
-          <span></span><span></span>
-        </button>
+        <div class="flex items-center gap-xs lg:hidden">
+          <!-- Seletor de idioma (mobile): globo ao lado do hamburguer -->
+          <div class="lang-switch lang-switch--mobile" data-dropdown="language">
+            <button type="button" class="lang-trigger" aria-haspopup="listbox" aria-expanded="false" aria-label="Selecionar idioma" data-i18n-attr="aria-label:lang.ariaSelect">
+              <span class="material-symbols-outlined lang-globe" aria-hidden="true">language</span>
+              <span class="material-symbols-outlined lang-caret" aria-hidden="true">expand_more</span>
+            </button>
+            <ul class="lang-menu lang-menu--mobile" role="listbox" aria-label="Idioma">
+              <li class="lang-option" role="option" data-lang="pt-BR" tabindex="-1" aria-selected="true">Portugues</li>
+              <li class="lang-option" role="option" data-lang="en" tabindex="-1" aria-selected="false">English</li>
+            </ul>
+          </div>
+
+          <button id="menuToggle" class="hamburger" aria-label="Abrir menu" data-label-open="Abrir menu" data-label-close="Fechar menu" data-i18n-attr="aria-label:menu.openAria; data-label-open:menu.openAria; data-label-close:menu.closeAria" aria-expanded="false" aria-controls="mobileMenu">
+            <span></span><span></span>
+          </button>
+        </div>
       </div>
     </div>
   </header>
@@ -114,34 +164,34 @@
       <!-- Marca -->
       <div class="mobile-menu-head" data-menu-item>
         <span class="mobile-head-name">EDMUNDO NEJM JR.</span>
-        <span class="mobile-head-sub">Advocacia</span>
+        <span class="mobile-head-sub" data-i18n="brand.sub">Advocacia</span>
       </div>
 
       <!-- Navegacao -->
       <nav class="mobile-menu-nav" aria-label="Menu de navegacao">
         <a href="#sobre" data-menu-item class="mobile-nav-row">
           <span class="mobile-nav-num" aria-hidden="true">01</span>
-          <span class="mobile-nav-label">Sobre</span>
+          <span class="mobile-nav-label" data-i18n="nav.sobre">Sobre</span>
           <span class="mobile-nav-arrow" aria-hidden="true"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 14.5 14.5 3.5M7 3.5h7.5v7.5"/></svg></span>
         </a>
         <a href="#areas" data-menu-item class="mobile-nav-row">
           <span class="mobile-nav-num" aria-hidden="true">02</span>
-          <span class="mobile-nav-label">Areas de atuacao</span>
+          <span class="mobile-nav-label" data-i18n="nav.areas">Areas de atuacao</span>
           <span class="mobile-nav-arrow" aria-hidden="true"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 14.5 14.5 3.5M7 3.5h7.5v7.5"/></svg></span>
         </a>
         <a href="#metodo" data-menu-item class="mobile-nav-row">
           <span class="mobile-nav-num" aria-hidden="true">03</span>
-          <span class="mobile-nav-label">Metodo</span>
+          <span class="mobile-nav-label" data-i18n="nav.metodo">Metodo</span>
           <span class="mobile-nav-arrow" aria-hidden="true"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 14.5 14.5 3.5M7 3.5h7.5v7.5"/></svg></span>
         </a>
         <a href="#escritorio" data-menu-item class="mobile-nav-row">
           <span class="mobile-nav-num" aria-hidden="true">04</span>
-          <span class="mobile-nav-label">Escritorio</span>
+          <span class="mobile-nav-label" data-i18n="nav.escritorio">Escritorio</span>
           <span class="mobile-nav-arrow" aria-hidden="true"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 14.5 14.5 3.5M7 3.5h7.5v7.5"/></svg></span>
         </a>
         <a href="#blog" data-menu-item class="mobile-nav-row">
           <span class="mobile-nav-num" aria-hidden="true">05</span>
-          <span class="mobile-nav-label">Conteudo</span>
+          <span class="mobile-nav-label" data-i18n="nav.blog">Conteudo</span>
           <span class="mobile-nav-arrow" aria-hidden="true"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 14.5 14.5 3.5M7 3.5h7.5v7.5"/></svg></span>
         </a>
       </nav>
@@ -149,13 +199,13 @@
       <!-- Rodape: CTA + endereco -->
       <div class="mobile-menu-foot" data-menu-cta>
         <a href="https://wa.me/5511991864862?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20uma%20orienta%C3%A7%C3%A3o%20jur%C3%ADdica%20e%20entender%20melhor%20como%20funciona%20o%20atendimento."
-           target="_blank" rel="noopener" class="mobile-cta-pill">
-          <span>Falar com o escritorio</span>
+           target="_blank" rel="noopener" class="mobile-cta-pill" data-i18n-wa>
+          <span data-i18n="cta.mobilePill">Falar com o escritorio</span>
           <span class="mobile-cta-icon" aria-hidden="true">
             <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12 12 2M5 2h7v7"/></svg>
           </span>
         </a>
-        <p class="mobile-foot-address">Av. Paulista, 1636 &middot; Sao Paulo &middot; SP</p>
+        <p class="mobile-foot-address" data-i18n-html="menu.addr">Av. Paulista, 1636 &middot; Sao Paulo &middot; SP</p>
       </div>
 
     </div>
@@ -175,7 +225,7 @@
           <div class="flex justify-center mt-[50px]">
             <span data-anim="hero-eyebrow" class="eyebrow eyebrow--dark">
               <span class="eyebrow-dot" aria-hidden="true"></span>
-              Direito empresarial e financeiro &middot; Operacoes complexas
+              <span data-i18n-html="hero.eyebrow">Direito empresarial e financeiro &middot; Operacoes complexas</span>
             </span>
           </div>
 
@@ -187,7 +237,7 @@
                 <div class="hero-title-tilt">
                   <div data-anim="hero-mark" class="hero-mark font-engrave" aria-hidden="true">
                     <span class="hero-mark-line" data-curve-title>EDMUNDO NEJM JR.</span>
-                    <span class="hero-mark-sub">Advocacia</span>
+                    <span class="hero-mark-sub" data-i18n="brand.sub">Advocacia</span>
                   </div>
                   <svg class="hero-curve" viewBox="0 0 1000 34" fill="none" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
                     <path class="hero-curve-path hero-curve-path--1" stroke-width="2.6" d="M120 10 C 350 22, 650 22, 880 10" />
@@ -197,12 +247,12 @@
               </div>
             </div>
 
-            <h1 data-anim="hero-slideup" class="hero-title-center font-display mt-xl">Conducao juridica de operacoes societarias e financeiras,<br>da estruturacao ao <span class="hero-headline-accent">fechamento</span>.</h1>
+            <h1 data-anim="hero-slideup" data-i18n-html="hero.titleHtml" class="hero-title-center font-display mt-xl">Assessoria em <span class="hero-headline-accent">operacoes complexas</span> nacionais e internacionais.</h1>
 
             <div data-anim="hero-fade" class="mt-xl">
               <a href="https://wa.me/5511991864862?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20uma%20orienta%C3%A7%C3%A3o%20jur%C3%ADdica%20e%20entender%20melhor%20como%20funciona%20o%20atendimento."
-                 target="_blank" rel="noopener" class="btn-primary btn-primary--lg btn-primary--pulse group">
-                <span>Falar com o escritorio</span>
+                 target="_blank" rel="noopener" class="btn-primary btn-primary--lg group" data-i18n-wa>
+                <span data-i18n="cta.hero">Falar com o escritorio</span>
                 <span class="btn-primary-icon" aria-hidden="true">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg>
                 </span>
@@ -212,14 +262,14 @@
 
           <!-- Base: textos curtos de detalhe (inferior esquerdo) -->
           <div class="hero-action max-w-sm">
-            <p data-anim="hero-fade" class="hero-sub font-body">M&amp;A, mercado de capitais e governanca para empresas, socios e investidores.</p>
-            <p data-anim="hero-fade" class="hero-reassure font-body mt-xs">Atendimento direto pelo WhatsApp, sem compromisso e sem promessa de resultado.</p>
-            <a href="#areas" data-anim="hero-fade" class="btn-ghost btn-ghost--light mt-sm">Conhecer areas de atuacao</a>
+            <p data-anim="hero-fade" class="hero-sub font-body" data-i18n="hero.sub">Assessoria em operações complexas nacionais e internacionais.</p>
+            <p data-anim="hero-fade" class="hero-reassure font-body mt-xs" data-i18n="hero.reassure">Atendimento direto pelo WhatsApp, sem compromisso e sem promessa de resultado.</p>
+            <a href="#areas" data-anim="hero-fade" class="btn-ghost btn-ghost--light mt-sm" data-i18n="hero.ghost">Conhecer areas de atuacao</a>
           </div>
         </div>
       </div>
 
-      <a href="#sobre" class="hero-scroll" aria-label="Rolar para Sobre">
+      <a href="#sobre" class="hero-scroll" aria-label="Rolar para Sobre" data-i18n-attr="aria-label:hero.scrollAria">
         <span class="hero-scroll-line" aria-hidden="true"></span>
       </a>
     </section>
@@ -247,24 +297,52 @@
             <div class="frame-divider hidden md:block self-stretch" aria-hidden="true"></div>
 
             <div class="about-body">
-              <span class="eyebrow mb-md"><span class="eyebrow-dot" aria-hidden="true"></span>Sobre o escritorio</span>
-              <h2 class="section-title font-display mb-lg" data-anim="section-title">Um escritorio construido sobre tecnica, etica e proximidade.</h2>
+              <span class="eyebrow mb-md"><span class="eyebrow-dot" aria-hidden="true"></span><span data-i18n="about.eyebrow">Sobre o escritorio</span></span>
+              <h2 class="section-title font-display mb-lg" data-anim="section-title" data-i18n="about.title">Um escritorio construido sobre tecnica, etica e proximidade.</h2>
 
-              <p data-anim="text-trace" class="about-lede font-display text-ink">
+              <p data-anim="text-trace" class="about-lede font-display text-ink" data-i18n="about.lede">
                 O Edmundo Nejm Jr. Advocacia atua ao lado de empresas, socios e investidores em decisoes onde o detalhe juridico define o resultado do negocio. Cada operacao recebe analise tecnica rigorosa e acompanhamento direto, da estruturacao a execucao.
               </p>
 
-              <p class="about-text mt-md" data-anim="about-text">
-                <!-- TODO: bio definitiva do advogado (trajetoria, formacao, filosofia). Texto provisorio abaixo. -->
+              <!-- TODO: bio definitiva do advogado (trajetoria, formacao, filosofia). Texto provisorio abaixo. Ao definir, atualizar tambem about.text em assets/js/i18n.en.js. -->
+              <p class="about-text mt-md" data-anim="about-text" data-i18n="about.text">
                 A pratica reune direito societario, financeiro e de mercado de capitais com uma conviccao simples: seguranca juridica nasce de clareza, metodo e responsabilidade. O cliente entende cada etapa, conhece os riscos e decide com base tecnica, nunca no escuro.
               </p>
 
-              <div class="about-badges mt-xl flex flex-wrap gap-sm" data-anim="about-text">
-                <span class="badge">Direito societario</span>
-                <span class="badge">Mercado de capitais</span>
-                <span class="badge">Governanca e compliance</span>
-              </div>
+
             </div>
+          </div>
+
+          <div class="spec-strip mt-xl" data-anim="about-text">
+
+            <div class="spec-col">
+              <span class="spec-col-num">01</span>
+              <span class="spec-col-title" data-i18n="about.spec1.title">Direito Societário</span>
+              <p class="spec-col-desc" data-i18n="about.spec1.desc">Constituição, reorganizações e estrutura jurídica para empresas em crescimento.</p>
+              <p class="spec-col-more" data-i18n="about.spec1.hover">Assessoria em holdings, fusões, cisões e governança societária.</p>
+            </div>
+
+            <div class="spec-col">
+              <span class="spec-col-num">02</span>
+              <span class="spec-col-title" data-i18n="about.spec2.title">Mercado de Capitais</span>
+              <p class="spec-col-desc" data-i18n="about.spec2.desc">Captação, emissão de valores mobiliários e conformidade regulatória.</p>
+              <p class="spec-col-more" data-i18n="about.spec2.hover">Do planejamento da oferta pública ao cumprimento das normas CVM.</p>
+            </div>
+
+            <div class="spec-col">
+              <span class="spec-col-num">03</span>
+              <span class="spec-col-title" data-i18n="about.spec3.title">Governança e Compliance</span>
+              <p class="spec-col-desc" data-i18n="about.spec3.desc">Programas de integridade, políticas internas e estruturas que trazem previsibilidade.</p>
+              <p class="spec-col-more" data-i18n="about.spec3.hover">Lei Anticorrupção, LGPD e controles alinhados às melhores práticas.</p>
+            </div>
+
+            <div class="spec-col">
+              <span class="spec-col-num">04</span>
+              <span class="spec-col-title" data-i18n="about.spec4.title">Projetos</span>
+              <p class="spec-col-desc" data-i18n="about.spec4.desc">Estruturação jurídica de project finance e financiamentos de longo prazo.</p>
+              <p class="spec-col-more" data-i18n="about.spec4.hover">SPEs, debêntures de infraestrutura e alocação contratual de riscos.</p>
+            </div>
+
           </div>
         </div>
       </section>
@@ -273,51 +351,51 @@
       <section id="areas" class="section bg-ink text-ivory">
         <div class="wrap mx-auto max-w-content px-sm sm:px-lg py-3xl">
           <div class="mb-2xl max-w-2xl">
-            <span class="eyebrow eyebrow--dark mb-md"><span class="eyebrow-dot" aria-hidden="true"></span>Areas de atuacao</span>
-            <h2 class="section-title section-title--light font-display" data-anim="section-title">Direito empresarial, do societario ao mercado de capitais.</h2>
+            <span class="eyebrow eyebrow--dark mb-md"><span class="eyebrow-dot" aria-hidden="true"></span><span data-i18n="areas.eyebrow">Areas de atuacao</span></span>
+            <h2 class="section-title section-title--light font-display" data-anim="section-title" data-i18n="areas.title">Direito empresarial, do societario ao mercado de capitais.</h2>
           </div>
 
           <div class="bento grid gap-sm sm:grid-cols-2 lg:grid-cols-3">
             <article class="area-card area-card--wide" data-anim="service-card">
               <span class="area-icon material-symbols-outlined">apartment</span>
-              <h3 class="area-title font-heading">Societario empresarial</h3>
-              <p class="area-text">Constituicao, reorganizacoes, alteracoes de controle e a estrutura juridica que sustenta o crescimento da empresa.</p>
+              <h3 class="area-title font-heading" data-i18n="areas.card1.title">Societario empresarial</h3>
+              <p class="area-text" data-i18n="areas.card1.text">Constituicao, reorganizacoes, alteracoes de controle e a estrutura juridica que sustenta o crescimento da empresa.</p>
             </article>
 
             <article class="area-card" data-anim="service-card">
               <span class="area-icon material-symbols-outlined">account_balance</span>
-              <h3 class="area-title font-heading">Financeiro e bancario</h3>
-              <p class="area-text">Emprestimos, financiamentos e leasing, com analise de contratos e garantias junto a instituicoes financeiras.</p>
+              <h3 class="area-title font-heading" data-i18n="areas.card2.title">Financeiro e bancario</h3>
+              <p class="area-text" data-i18n="areas.card2.text">Emprestimos, financiamentos e leasing, com analise de contratos e garantias junto a instituicoes financeiras.</p>
             </article>
 
             <article class="area-card" data-anim="service-card">
               <span class="area-icon material-symbols-outlined">handshake</span>
-              <h3 class="area-title font-heading">Fusoes e aquisicoes</h3>
-              <p class="area-text">Conducao de M&amp;A: due diligence, negociacao, contratos definitivos e fechamento da operacao.</p>
+              <h3 class="area-title font-heading" data-i18n="areas.card3.title">Fusoes e aquisicoes</h3>
+              <p class="area-text" data-i18n="areas.card3.text">Conducao de M&amp;A: due diligence, negociacao, contratos definitivos e fechamento da operacao.</p>
             </article>
 
             <article class="area-card" data-anim="service-card">
               <span class="area-icon material-symbols-outlined">groups</span>
-              <h3 class="area-title font-heading">Socios e acionistas</h3>
-              <p class="area-text">Acordos de socios e acionistas, governanca da relacao societaria e prevencao de conflitos.</p>
+              <h3 class="area-title font-heading" data-i18n="areas.card4.title">Socios e acionistas</h3>
+              <p class="area-text" data-i18n="areas.card4.text">Acordos de socios e acionistas, governanca da relacao societaria e prevencao de conflitos.</p>
             </article>
 
             <article class="area-card" data-anim="service-card">
               <span class="area-icon material-symbols-outlined">foundation</span>
-              <h3 class="area-title font-heading">Financiamento de projetos</h3>
-              <p class="area-text">Estruturacao juridica de project finance, alocacao de riscos e contratos de longo prazo.</p>
+              <h3 class="area-title font-heading" data-i18n="areas.card5.title">Financiamento de projetos</h3>
+              <p class="area-text" data-i18n="areas.card5.text">Estruturacao juridica de project finance, alocacao de riscos e contratos de longo prazo.</p>
             </article>
 
             <article class="area-card" data-anim="service-card">
               <span class="area-icon material-symbols-outlined">trending_up</span>
-              <h3 class="area-title font-heading">Mercado de capitais</h3>
-              <p class="area-text">Operacoes de captacao, emissao de valores mobiliarios e conformidade regulatoria.</p>
+              <h3 class="area-title font-heading" data-i18n="areas.card6.title">Mercado de capitais</h3>
+              <p class="area-text" data-i18n="areas.card6.text">Operacoes de captacao, emissao de valores mobiliarios e conformidade regulatoria.</p>
             </article>
 
             <article class="area-card area-card--wide" data-anim="service-card">
               <span class="area-icon material-symbols-outlined">verified_user</span>
-              <h3 class="area-title font-heading">Compliance e governanca</h3>
-              <p class="area-text">Programas de integridade, politicas internas e estruturas de governanca que reduzem risco e dao previsibilidade a operacao.</p>
+              <h3 class="area-title font-heading" data-i18n="areas.card7.title">Compliance e governanca</h3>
+              <p class="area-text" data-i18n="areas.card7.text">Programas de integridade, politicas internas e estruturas de governanca que reduzem risco e dao previsibilidade a operacao.</p>
             </article>
           </div>
         </div>
@@ -327,74 +405,74 @@
       <section id="metodo" class="section bg-paper">
         <div class="wrap mx-auto max-w-content px-sm sm:px-lg py-3xl">
           <div class="mb-2xl max-w-2xl">
-            <span class="eyebrow mb-md"><span class="eyebrow-dot" aria-hidden="true"></span>Como trabalhamos</span>
-            <h2 class="section-title font-display" data-anim="section-title">Um metodo claro, do primeiro contato ao acompanhamento.</h2>
+            <span class="eyebrow mb-md"><span class="eyebrow-dot" aria-hidden="true"></span><span data-i18n="method.eyebrow">Como trabalhamos</span></span>
+            <h2 class="section-title font-display" data-anim="section-title" data-i18n="method.title">Um metodo claro, do primeiro contato ao acompanhamento.</h2>
           </div>
 
           <ol class="method grid gap-sm md:grid-cols-2 lg:grid-cols-4">
             <li class="method-step" data-anim="service-card">
               <span class="method-num font-engrave">01</span>
-              <h3 class="method-title font-heading">Primeiro contato</h3>
-              <p class="method-text">Entendemos o negocio, o objetivo e o contexto da operacao antes de qualquer parecer.</p>
+              <h3 class="method-title font-heading" data-i18n="method.step1.title">Primeiro contato</h3>
+              <p class="method-text" data-i18n="method.step1.text">Entendemos o negocio, o objetivo e o contexto da operacao antes de qualquer parecer.</p>
             </li>
             <li class="method-step" data-anim="service-card">
               <span class="method-num font-engrave">02</span>
-              <h3 class="method-title font-heading">Analise do caso</h3>
-              <p class="method-text">Estudo tecnico dos documentos, dos riscos e das alternativas juridicas disponiveis.</p>
+              <h3 class="method-title font-heading" data-i18n="method.step2.title">Analise do caso</h3>
+              <p class="method-text" data-i18n="method.step2.text">Estudo tecnico dos documentos, dos riscos e das alternativas juridicas disponiveis.</p>
             </li>
             <li class="method-step" data-anim="service-card">
               <span class="method-num font-engrave">03</span>
-              <h3 class="method-title font-heading">Orientacao estrategica</h3>
-              <p class="method-text">Apresentamos o caminho recomendado com clareza, riscos e proximos passos definidos.</p>
+              <h3 class="method-title font-heading" data-i18n="method.step3.title">Orientacao estrategica</h3>
+              <p class="method-text" data-i18n="method.step3.text">Apresentamos o caminho recomendado com clareza, riscos e proximos passos definidos.</p>
             </li>
             <li class="method-step" data-anim="service-card">
               <span class="method-num font-engrave">04</span>
-              <h3 class="method-title font-heading">Acompanhamento</h3>
-              <p class="method-text">Conducao e acompanhamento da operacao ate a execucao, com o cliente informado a cada etapa.</p>
+              <h3 class="method-title font-heading" data-i18n="method.step4.title">Acompanhamento</h3>
+              <p class="method-text" data-i18n="method.step4.text">Conducao e acompanhamento da operacao ate a execucao, com o cliente informado a cada etapa.</p>
             </li>
           </ol>
         </div>
       </section>
 
       <!-- ===================== ESCRITORIO / PROVA INSTITUCIONAL ===================== -->
-      <section id="escritorio" class="section bg-ink text-ivory">
+      <section id="escritorio" class="section bg-paper">
         <div class="wrap mx-auto max-w-content px-sm sm:px-lg py-3xl">
           <div class="grid gap-2xl md:grid-cols-[1.1fr_1px_1fr] md:items-stretch">
 
             <div class="office-info">
-              <span class="eyebrow eyebrow--dark mb-md"><span class="eyebrow-dot" aria-hidden="true"></span>O escritorio</span>
-              <h2 class="section-title section-title--light font-display mb-lg" data-anim="section-title">Na Avenida Paulista, no centro de decisao de Sao Paulo.</h2>
+              <span class="eyebrow mb-md"><span class="eyebrow-dot" aria-hidden="true"></span><span data-i18n="office.eyebrow">O escritorio</span></span>
+              <h2 class="section-title font-display mb-lg" data-anim="section-title" data-i18n="office.title">Na Avenida Paulista, no centro de decisao de Sao Paulo.</h2>
 
               <div class="office-quote" data-anim="diff-quote">
-                <p data-anim="text-trace" data-trace-end="outline" class="font-display italic text-ivory">
+                <p data-anim="text-trace" data-trace-end="outline" class="font-display italic text-ink" data-i18n="office.quote">
                   Seguranca juridica nasce de clareza, metodo e responsabilidade.
                 </p>
               </div>
 
               <dl class="office-facts mt-xl" data-anim="about-text">
                 <div class="office-fact">
-                  <dt><span class="material-symbols-outlined">location_on</span>Endereco</dt>
-                  <dd>Avenida Paulista, 1636 &middot; Conjunto 706<br>Cerqueira Cesar &middot; Sao Paulo - SP &middot; 01310-200</dd>
+                  <dt><span class="material-symbols-outlined">location_on</span><span data-i18n="office.factAddrLabel">Endereco</span></dt>
+                  <dd data-i18n-html="office.factAddrValueHtml">Avenida Paulista, 1636 &middot; Conjunto 706<br>Cerqueira Cesar &middot; Sao Paulo - SP &middot; 01310-200</dd>
                 </div>
                 <div class="office-fact">
-                  <dt><span class="material-symbols-outlined">link</span>Perfil</dt>
+                  <dt><span class="material-symbols-outlined">link</span><span data-i18n="office.profileLabel">Perfil</span></dt>
                   <dd><a href="https://br.linkedin.com/in/edmundo-nejm-junior-lawyer" target="_blank" rel="noopener" class="inline-link">LinkedIn &middot; Edmundo Nejm Jr.</a></dd>
                 </div>
               </dl>
 
               <div class="office-actions mt-xl flex flex-wrap gap-sm">
                 <a href="https://www.google.com/maps/dir/?api=1&destination=Avenida+Paulista+1636+Sao+Paulo+SP+01310-200"
-                   target="_blank" rel="noopener" class="btn-ghost btn-ghost--light">Ver rotas</a>
-                <a href="tel:+5511991864862" class="btn-ghost btn-ghost--light">(11) 99186-4862</a>
+                   target="_blank" rel="noopener" class="btn-ghost" data-i18n="office.routes">Ver rotas</a>
+                <a href="tel:+5511991864862" class="btn-ghost">(11) 99186-4862</a>
               </div>
             </div>
 
-            <div class="frame-divider frame-divider--light hidden md:block self-stretch" aria-hidden="true"></div>
+            <div class="frame-divider hidden md:block self-stretch" aria-hidden="true"></div>
 
             <div class="office-map" data-anim="loc-map">
               <div class="map-shell">
                 <iframe
-                  title="Mapa - Avenida Paulista 1636, Sao Paulo"
+                  title="Mapa - Avenida Paulista 1636, Sao Paulo" data-i18n-attr="title:office.mapTitle"
                   src="https://www.google.com/maps?q=Avenida+Paulista+1636+Sao+Paulo+SP+01310-200&output=embed"
                   loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
               </div>
@@ -408,31 +486,20 @@
         <div class="wrap mx-auto max-w-content px-sm sm:px-lg py-3xl">
           <div class="mb-2xl flex flex-wrap items-end justify-between gap-md">
             <div class="max-w-2xl">
-              <span class="eyebrow mb-md"><span class="eyebrow-dot" aria-hidden="true"></span>Conteudo</span>
-              <h2 class="section-title font-display" data-anim="section-title">Analises sobre direito empresarial e operacoes.</h2>
+              <span class="eyebrow mb-md"><span class="eyebrow-dot" aria-hidden="true"></span><span data-i18n="blog.eyebrow">Conteudo</span></span>
+              <h2 class="section-title font-display" data-anim="section-title" data-i18n="blog.title">Analises sobre direito empresarial e operacoes.</h2>
             </div>
           </div>
 
-          <!-- TODO: substituir pelos posts reais quando houver conteudo do blog -->
-          <div class="blog grid gap-sm md:grid-cols-3">
-            <article class="post-card" data-anim="service-card">
-              <div class="post-tag">Societario</div>
-              <h3 class="post-title font-heading">O que um acordo de socios bem feito protege</h3>
-              <p class="post-text">Como a estrutura societaria antecipa conflitos e da previsibilidade a relacao entre socios.</p>
-              <span class="post-link">Em breve <span class="material-symbols-outlined">arrow_forward</span></span>
-            </article>
-            <article class="post-card" data-anim="service-card">
-              <div class="post-tag">M&amp;A</div>
-              <h3 class="post-title font-heading">Due diligence: onde as operacoes travam</h3>
-              <p class="post-text">Os pontos de atencao que definem o sucesso de uma fusao ou aquisicao.</p>
-              <span class="post-link">Em breve <span class="material-symbols-outlined">arrow_forward</span></span>
-            </article>
-            <article class="post-card" data-anim="service-card">
-              <div class="post-tag">Mercado de capitais</div>
-              <h3 class="post-title font-heading">Captacao: o que avaliar antes de emitir</h3>
-              <p class="post-text">Conformidade regulatoria e estrutura juridica em operacoes de captacao.</p>
-              <span class="post-link">Em breve <span class="material-symbols-outlined">arrow_forward</span></span>
-            </article>
+          <!-- Board renderizado por blog-render.js a partir de posts.js (3 destaques) -->
+          <div id="blogBoard" class="blog grid gap-sm md:grid-cols-3" aria-live="polite"></div>
+
+          <div class="blog-board-cta" data-anim="about-text">
+            <p data-i18n="blog.boardText">Analises praticas das decisoes juridicas por tras de cada operacao.</p>
+            <a href="/blog/" class="btn-outline">
+              <span data-i18n="blog.viewAll">Ver todos os artigos</span>
+              <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+            </a>
           </div>
         </div>
       </section>
@@ -440,13 +507,13 @@
       <!-- ===================== CTA FINAL ===================== -->
       <section class="section cta-final bg-ink text-ivory">
         <div class="wrap mx-auto max-w-content px-sm sm:px-lg py-3xl text-center">
-          <span class="eyebrow eyebrow--dark mb-md justify-center"><span class="eyebrow-dot" aria-hidden="true"></span>Fale com o escritorio</span>
-          <h2 class="cta-title font-display mx-auto max-w-3xl" data-anim="section-title">Tem uma operacao ou decisao societaria pela frente? Vamos conversar.</h2>
-          <p class="cta-sub mx-auto max-w-xl mt-md" data-anim="about-text">Atendimento direto, tecnico e responsavel. Sem promessas de resultado, com clareza sobre cada etapa.</p>
+          <span class="eyebrow eyebrow--dark mb-md justify-center"><span class="eyebrow-dot" aria-hidden="true"></span><span data-i18n="ctaFinal.eyebrow">Fale com o escritorio</span></span>
+          <h2 class="cta-title font-display mx-auto max-w-3xl" data-anim="section-title" data-i18n="ctaFinal.title">Tem uma operacao ou decisao societaria pela frente? Vamos conversar.</h2>
+          <p class="cta-sub mx-auto max-w-xl mt-md" data-anim="about-text" data-i18n="ctaFinal.sub">Atendimento direto, tecnico e responsavel. Sem promessas de resultado, com clareza sobre cada etapa.</p>
           <div class="mt-2xl flex justify-center" data-anim="final-cta">
             <a href="https://wa.me/5511991864862?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20uma%20orienta%C3%A7%C3%A3o%20jur%C3%ADdica%20e%20entender%20melhor%20como%20funciona%20o%20atendimento."
-               target="_blank" rel="noopener" class="btn-primary btn-primary--lg group">
-              <span>Falar com o escritorio</span>
+               target="_blank" rel="noopener" class="btn-primary btn-primary--lg group" data-i18n-wa>
+              <span data-i18n="cta.final">Falar com o escritorio</span>
               <span class="btn-primary-icon" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg>
               </span>
@@ -468,24 +535,24 @@
 
         <div class="footer-brand">
           <img src="assets/images/logo-full.png" alt="Edmundo Nejm Jr. Advocacia" class="footer-logo">
-          <p class="footer-tagline mt-md">Direito empresarial e operacoes societarias e financeiras de alta complexidade.</p>
+          <p class="footer-tagline mt-md" data-i18n="footer.tagline">Direito empresarial e operacoes societarias e financeiras de alta complexidade.</p>
         </div>
 
         <nav class="footer-nav" aria-label="Navegacao do rodape">
-          <h3 class="footer-h">Navegacao</h3>
-          <a href="#sobre">Sobre</a>
-          <a href="#areas">Areas de atuacao</a>
-          <a href="#metodo">Metodo</a>
-          <a href="#escritorio">Escritorio</a>
-          <a href="#blog">Conteudo</a>
+          <h3 class="footer-h" data-i18n="footer.navH">Navegacao</h3>
+          <a href="#sobre" data-i18n="nav.sobre">Sobre</a>
+          <a href="#areas" data-i18n="nav.areas">Areas de atuacao</a>
+          <a href="#metodo" data-i18n="nav.metodo">Metodo</a>
+          <a href="#escritorio" data-i18n="nav.escritorio">Escritorio</a>
+          <a href="#blog" data-i18n="nav.blog">Conteudo</a>
         </nav>
 
         <div class="footer-contact">
-          <h3 class="footer-h">Contato</h3>
-          <a href="https://wa.me/5511991864862" target="_blank" rel="noopener" class="footer-contact-line">(11) 99186-4862 &middot; WhatsApp</a>
-          <a href="tel:+5511991864862" class="footer-contact-line">(11) 99186-4862 &middot; Telefone</a>
+          <h3 class="footer-h" data-i18n="footer.contactH">Contato</h3>
+          <a href="https://wa.me/5511991864862" target="_blank" rel="noopener" class="footer-contact-line" data-i18n-html="footer.waLine">(11) 99186-4862 &middot; WhatsApp</a>
+          <a href="tel:+5511991864862" class="footer-contact-line" data-i18n-html="footer.phoneLine">(11) 99186-4862 &middot; Telefone</a>
           <a href="mailto:edmundo@nejm.com.br" class="footer-contact-line">edmundo@nejm.com.br</a>
-          <p class="footer-contact-line footer-contact-line--muted">Av. Paulista, 1636 &middot; Cj. 706 &middot; Sao Paulo - SP</p>
+          <p class="footer-contact-line footer-contact-line--muted" data-i18n-html="footer.addr">Av. Paulista, 1636 &middot; Cj. 706 &middot; Sao Paulo - SP</p>
 
           <div class="footer-social mt-md flex items-center gap-sm">
             <a href="https://wa.me/5511991864862" target="_blank" rel="noopener" class="social-link social-link--whatsapp" aria-label="WhatsApp">
@@ -494,15 +561,18 @@
             <a href="https://br.linkedin.com/in/edmundo-nejm-junior-lawyer" target="_blank" rel="noopener" class="social-link social-link--linkedin" aria-label="LinkedIn">
               <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3V9Zm7 0h3.8v1.64h.05c.53-.95 1.83-1.95 3.76-1.95 4.02 0 4.76 2.5 4.76 5.76V21h-4v-5.3c0-1.26-.02-2.9-1.77-2.9-1.77 0-2.04 1.38-2.04 2.8V21h-4V9Z"/></svg>
             </a>
-            <a href="mailto:edmundo@nejm.com.br" class="social-link social-link--mail" aria-label="E-mail">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
-            </a>
+            <span class="mail-copy">
+              <a href="mailto:edmundo@nejm.com.br" data-copy-email="edmundo@nejm.com.br" class="social-link social-link--mail" aria-label="Copiar e-mail" data-i18n-attr="aria-label:footer.copyAria">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+              </a>
+              <span class="copy-toast" role="status" aria-live="polite" data-i18n="footer.copied">E-mail copiado</span>
+            </span>
           </div>
         </div>
       </div>
 
       <div class="footer-base mt-2xl">
-        <p>&copy; <span id="year">2026</span> Edmundo Nejm Junior Sociedade Individual de Advocacia. Todos os direitos reservados.</p>
+        <p data-i18n-html="footer.copyright">&copy; <span id="year">2026</span> Edmundo Nejm Junior Sociedade Individual de Advocacia. Todos os direitos reservados.</p>
         <p class="footer-credit">Site desenvolvido por <a href="https://almeidaescaladigital.com/" target="_blank" rel="noopener">Almeida Escala Digital</a>. Todos os direitos reservados.</p>
       </div>
     </div>
@@ -511,17 +581,19 @@
   <!-- ===================== STICKY BAR (mobile) ===================== -->
   <div id="mobileStickyBar" class="mobile-sticky-bar lg:hidden">
     <a href="https://wa.me/5511991864862?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20uma%20orienta%C3%A7%C3%A3o%20jur%C3%ADdica%20e%20entender%20melhor%20como%20funciona%20o%20atendimento."
-       target="_blank" rel="noopener" class="sticky-cta">Falar com o escritorio</a>
+       target="_blank" rel="noopener" class="sticky-cta" data-i18n="cta.sticky" data-i18n-wa>Falar com o escritorio</a>
   </div>
 
   <!-- ===================== WHATSAPP FAB ===================== -->
-  <a id="whatsappFab" href="https://wa.me/5511991864862?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20uma%20orienta%C3%A7%C3%A3o%20jur%C3%ADdica%20e%20entender%20melhor%20como%20funciona%20o%20atendimento." target="_blank" rel="noopener" aria-label="Fale conosco no WhatsApp">
+  <a id="whatsappFab" href="https://wa.me/5511991864862?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20uma%20orienta%C3%A7%C3%A3o%20jur%C3%ADdica%20e%20entender%20melhor%20como%20funciona%20o%20atendimento." target="_blank" rel="noopener" aria-label="Fale conosco no WhatsApp" data-i18n-attr="aria-label:wa.fabAria" data-i18n-wa>
     <span class="wa-ico wa-ico--lg" aria-hidden="true"></span>
   </a>
 
   <!-- ===================== WHATSAPP CHAT WIDGET (desktop) ===================== -->
   <div id="waWidget" class="wa-widget hidden md:block"
     data-teaser-delay="10000"
+    data-i18n-attr="data-msg1:wa.msg1; data-msg2:wa.msg2; data-msg3:wa.msg3; data-end:wa.end"
+    data-i18n-json="data-faqs:wa.faqs"
     data-msg1="Ola! Sou a assistente virtual do escritorio Edmundo Nejm Jr. Tenho algumas respostas por aqui. Escolha um tema abaixo."
     data-msg2="Ola! Posso adiantar algumas informacoes sobre o escritorio. Toque numa duvida para comecar."
     data-msg3="Ola! Veja as duvidas mais frequentes abaixo ou fale direto com o Dr. Edmundo no WhatsApp."
@@ -532,19 +604,24 @@
         <div class="wa-thread" id="waThread"></div>
         <div class="wa-quick" id="waQuick" aria-label="Duvidas frequentes"></div>
       </div>
-      <a class="wa-cta" href="https://wa.me/5511991864862?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20uma%20orienta%C3%A7%C3%A3o%20jur%C3%ADdica%20e%20entender%20melhor%20como%20funciona%20o%20atendimento." target="_blank" rel="noopener">Falar no WhatsApp</a>
+      <a class="wa-cta" href="https://wa.me/5511991864862?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20uma%20orienta%C3%A7%C3%A3o%20jur%C3%ADdica%20e%20entender%20melhor%20como%20funciona%20o%20atendimento." target="_blank" rel="noopener" data-i18n="cta.waPanel" data-i18n-wa>Falar no WhatsApp</a>
     </div>
     <button type="button" class="wa-close" id="waClose" aria-label="Fechar conversa"></button>
   </div>
 
   <!-- WhatsApp teaser (desktop) -->
   <div id="waTeaser" class="wa-teaser hidden md:block">
-    <button type="button" class="wa-teaser-bubble" id="waTeaserOpen">Ola, como posso ajudar?</button>
+    <button type="button" class="wa-teaser-bubble" id="waTeaserOpen" data-i18n="wa.teaser">Ola, como posso ajudar?</button>
     <button type="button" class="wa-teaser-x" id="waTeaserClose" aria-label="Dispensar mensagem"></button>
   </div>
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
-  <script src="assets/js/main.js?v=17" defer></script>
+  <!-- i18n.core.js DEVE vir antes do main.js: aplica EN antes dos splitters de caractere -->
+  <script src="assets/js/i18n.core.js?v=2" defer></script>
+  <!-- posts.js + blog-render.js antes do main.js: o board e montado antes do GSAP -->
+  <script src="assets/js/posts.js?v=1" defer></script>
+  <script src="assets/js/blog-render.js?v=2" defer></script>
+  <script src="assets/js/main.js?v=23" defer></script>
 </body>
 </html>

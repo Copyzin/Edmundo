@@ -10,6 +10,10 @@
   var hasGSAP = typeof window.gsap !== 'undefined';
   var hasST = typeof window.ScrollTrigger !== 'undefined';
 
+  // i18n: referencia do rebuild do widget WhatsApp (atribuida no bloco do widget).
+  // O contrato window.__i18nRebuild (definido no fim) e chamado pelo i18n.core.js ao trocar idioma.
+  var waRebuild = null;
+
   if (!hasGSAP || !hasST || prefersReduced) {
     document.documentElement.classList.add('reveal-immediate');
   }
@@ -39,12 +43,23 @@
   var lastY = window.scrollY || 0;
   var upAccum = 0;
 
+  function closeAllNavDropdowns() {
+    if (!header) return;
+    var open = header.querySelectorAll('.nav-group.is-open, [data-dropdown].is-open');
+    [].forEach.call(open, function (g) {
+      g.classList.remove('is-open');
+      var btn = g.querySelector('[aria-expanded]');
+      if (btn) btn.setAttribute('aria-expanded', 'false');
+    });
+  }
+
   function updateHeader() {
     if (!header) return;
     var y = window.scrollY || 0;
     var heroH = hero ? hero.offsetHeight : 0;
     header.classList.toggle('is-elevated', y > 8);
     var exitStart = Math.max(heroH - EXIT_ZONE, 0);
+    var dy = y - lastY;
 
     if (!hero || y < exitStart) {
       header.style.transition = '';
@@ -52,19 +67,31 @@
       header.classList.remove('is-hidden');
       upAccum = 0;
     } else if (y < heroH) {
-      var p = Math.min((y - exitStart) / EXIT_ZONE, 1);
-      header.style.transition = 'none';
-      header.style.transform = 'translateY(' + (-p * 100) + '%)';
-      header.classList.remove('is-hidden');
-      upAccum = 0;
+      if (dy <= 0) {
+        // scrolling up: show header immediately, no reverse-exit animation
+        header.style.transition = '';
+        header.style.transform = 'translateY(0)';
+        header.classList.remove('is-hidden');
+        upAccum = 0;
+      } else {
+        // scrolling down: proportional exit; collapse any open dropdown
+        closeAllNavDropdowns();
+        var p = Math.min((y - exitStart) / EXIT_ZONE, 1);
+        header.style.transition = 'none';
+        header.style.transform = 'translateY(' + (-p * 100) + '%)';
+        header.classList.remove('is-hidden');
+        upAccum = 0;
+      }
     } else {
       header.style.transition = '';
       header.style.transform = '';
-      var dy = y - lastY;
       if (dy < 0) { upAccum += -dy; }
       else if (dy > DOWN_DELTA_THRESHOLD) { upAccum = 0; }
       if (upAccum >= UP_REVEAL_THRESHOLD) { header.classList.remove('is-hidden'); }
-      else { header.classList.add('is-hidden'); }
+      else {
+        if (!header.classList.contains('is-hidden')) closeAllNavDropdowns();
+        header.classList.add('is-hidden');
+      }
     }
     lastY = y;
   }
@@ -76,8 +103,9 @@
   var stickyBar = document.getElementById('mobileStickyBar');
 
   function updateFloat() {
-    if (!hero) return;
-    var show = (window.scrollY || 0) > hero.offsetHeight * 0.55;
+    // Paginas internas (/blog, artigos) nao tem .hero: usa um limiar fixo de scroll.
+    var threshold = hero ? hero.offsetHeight * 0.55 : 320;
+    var show = (window.scrollY || 0) > threshold;
     if (stickyBar) stickyBar.classList.toggle('is-visible', show);
     if (fab) fab.classList.toggle('is-visible', show);
   }
@@ -97,6 +125,89 @@
   window.addEventListener('resize', function () { updateHeader(); updateFloat(); });
   updateHeader();
   updateFloat();
+
+  /* ============================================================
+     NAV DROPDOWN - "Conteudo" -> categorias do blog (desktop only)
+     O nav desktop e hidden lg:flex, entao o dropdown nunca aparece no mobile.
+     Itens gerados de window.__POSTS (fonte unica, igual ao board). Cada item
+     aponta p/ /blog/#cat-<chave>; o scroll-margin-top no CSS posiciona abaixo
+     do header fixo. Hover tolerante (dwell p/ abrir, tolerancia p/ fechar) +
+     teclado (foco abre, Esc fecha). Re-renderiza no i18n:applied (troca de idioma).
+     ============================================================ */
+  function initContentDropdown() {
+    var DATA = window.__POSTS;
+    if (!DATA || !DATA.categories || !DATA.categoryOrder) return;
+    var trigger = document.querySelector('#siteHeader nav a[data-i18n="nav.blog"]');
+    if (!trigger || trigger.closest('.nav-group')) return; // idempotente
+
+    function escHtml(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+    function lang() { return document.documentElement.getAttribute('data-lang') === 'en' ? 'en' : 'pt'; }
+    function catLabel(key, l) { var c = DATA.categories[key]; return c ? (c[l] || c.pt) : key; }
+
+    // Envolve o link num grupo sem quebrar o flex do nav; painel e filho do grupo (hover tolerante)
+    var group = document.createElement('span');
+    group.className = 'nav-group';
+    trigger.parentNode.insertBefore(group, trigger);
+    group.appendChild(trigger);
+    trigger.classList.add('nav-group__trigger');
+    trigger.setAttribute('aria-haspopup', 'true');
+    trigger.setAttribute('aria-expanded', 'false');
+
+    // Caret e IRMAO do trigger (filho do grupo), nao filho do <a>: o i18n reescreve o
+    // textContent do trigger ao trocar idioma e apagaria um caret filho. Como irmao,
+    // sobrevive; e nao colide com o .nav-link::after (sublinhado do link).
+    var caret = document.createElement('span');
+    caret.className = 'nav-caret';
+    caret.setAttribute('aria-hidden', 'true');
+    group.appendChild(caret);
+
+    var panel = document.createElement('div');
+    panel.className = 'nav-dropdown';
+    panel.setAttribute('role', 'menu');
+    group.appendChild(panel);
+
+    function buildItems() {
+      var l = lang();
+      var eyebrow = l === 'en' ? 'By practice area' : 'Por área de atuação';
+      var html = '<div class="nav-dropdown__inner">' +
+        '<p class="nav-dropdown__eyebrow">' + eyebrow + '</p>';
+      DATA.categoryOrder.forEach(function (key) {
+        if (!DATA.categories[key]) return;
+        html += '<a class="nav-dropdown__item" role="menuitem" href="/blog/#cat-' + key + '">' +
+          '<span class="nav-dropdown__label">' + escHtml(catLabel(key, l)) + '</span>' +
+          '<span class="nav-dropdown__arrow material-symbols-outlined" aria-hidden="true">arrow_forward</span>' +
+        '</a>';
+      });
+      html += '</div>';
+      panel.innerHTML = html;
+    }
+    buildItems();
+    document.addEventListener('i18n:applied', buildItems);
+
+    var OPEN_DELAY = 120, CLOSE_DELAY = 220, openT = null, closeT = null;
+    function isOpen() { return group.classList.contains('is-open'); }
+    function showNow() { clearTimeout(openT); clearTimeout(closeT); group.classList.add('is-open'); trigger.setAttribute('aria-expanded', 'true'); }
+    function closeNow() { clearTimeout(openT); clearTimeout(closeT); group.classList.remove('is-open'); trigger.setAttribute('aria-expanded', 'false'); }
+
+    group.addEventListener('mouseenter', function () {
+      clearTimeout(closeT);               // re-entrada cancela o fechamento
+      if (isOpen()) return;
+      clearTimeout(openT);
+      openT = setTimeout(showNow, OPEN_DELAY); // so abre apos o dwell (flick nao abre)
+    });
+    group.addEventListener('mouseleave', function () {
+      clearTimeout(openT);                // cancela abertura pendente
+      if (isOpen()) { clearTimeout(closeT); closeT = setTimeout(closeNow, CLOSE_DELAY); }
+    });
+    group.addEventListener('focusin', function () { clearTimeout(closeT); showNow(); }); // teclado: abre sem dwell
+    group.addEventListener('focusout', function (e) {
+      if (!group.contains(e.relatedTarget)) { clearTimeout(closeT); closeT = setTimeout(closeNow, CLOSE_DELAY); }
+    });
+    group.addEventListener('keydown', function (e) { if (e.key === 'Escape') { closeNow(); trigger.focus(); } });
+    // clique num item: fecha o painel antes de navegar/rolar
+    panel.addEventListener('click', function (e) { if (e.target.closest('.nav-dropdown__item')) closeNow(); });
+  }
+  initContentDropdown();
 
   /* ============================================================
      MOBILE MENU - clip-path splash + staggered items
@@ -119,14 +230,14 @@
     if (!mobileMenu) return;
     mobileMenu.classList.add('is-open');
     document.body.classList.add('menu-open');
-    if (menuToggle) { menuToggle.setAttribute('aria-expanded', 'true'); menuToggle.setAttribute('aria-label', 'Fechar menu'); }
+    if (menuToggle) { menuToggle.setAttribute('aria-expanded', 'true'); menuToggle.setAttribute('aria-label', menuToggle.dataset.labelClose || 'Fechar menu'); }
     revealMenuItems();
   }
   function closeMenu() {
     if (!mobileMenu) return;
     mobileMenu.classList.remove('is-open');
     document.body.classList.remove('menu-open');
-    if (menuToggle) { menuToggle.setAttribute('aria-expanded', 'false'); menuToggle.setAttribute('aria-label', 'Abrir menu'); }
+    if (menuToggle) { menuToggle.setAttribute('aria-expanded', 'false'); menuToggle.setAttribute('aria-label', menuToggle.dataset.labelOpen || 'Abrir menu'); }
     window.setTimeout(resetMenuItems, 400);
   }
   if (menuToggle) {
@@ -147,7 +258,11 @@
      TEXT TRACE - char cascade
      ============================================================ */
   var traceTargets = document.querySelectorAll('[data-anim="text-trace"]');
-  traceTargets.forEach(function (el) {
+  /* Idempotente: re-executavel quando o i18n troca o texto-fonte. Antes de re-fragmentar,
+     o i18n.core.js restaura el.textContent ao texto puro; aqui desconectamos o observer
+     anterior (guardado em el.__traceIO) para nao empilhar listeners no rebuild. */
+  function buildTextTrace(el) {
+    if (el.__traceIO) { try { el.__traceIO.disconnect(); } catch (e) {} el.__traceIO = null; }
     var hasInlineChildren = Array.prototype.some.call(el.childNodes, function (n) { return n.nodeType === 1; });
     if (hasInlineChildren) { return; }
 
@@ -191,8 +306,10 @@
         }
       });
     }, { threshold: 0.1 });
+    el.__traceIO = io;
     io.observe(el);
-  });
+  }
+  traceTargets.forEach(buildTextTrace);
 
   /* ============================================================
      HERO CURVE - line draw
@@ -232,8 +349,13 @@
     return frag;
   }
 
-  if (slideTitle) {
+  /* Idempotente: o i18n.core.js reseta o innerHTML do H1 (via data-i18n-html) ANTES de
+     chamar este rebuild, entao buildHeroSlide sempre parte de markup limpo (texto + span
+     de acento + br) e re-fragmenta sem duplicar. Reinicia slideChars e re-localiza accentEl. */
+  function buildHeroSlide() {
+    if (!slideTitle) return;
     accentEl = slideTitle.querySelector('.hero-headline-accent');
+    slideChars = [];
     var srcNodes = Array.prototype.slice.call(slideTitle.childNodes);
     slideTitle.textContent = '';
     srcNodes.forEach(function (node) {
@@ -250,6 +372,18 @@
         slideTitle.appendChild(node);
       }
     });
+  }
+  buildHeroSlide();
+
+  /* Estado final visivel do hero (usado no rebuild de i18n: troca instantanea, sem re-animar
+     a timeline inteira do hero). No primeiro load quem revela e a heroTL abaixo. */
+  function showHeroFinal() {
+    if (slideTitle) {
+      if (hasGSAP) { try { gsap.set(slideTitle, { opacity: 1 }); } catch (e) { slideTitle.style.opacity = '1'; } }
+      else { slideTitle.style.opacity = '1'; }
+    }
+    if (slideChars.length && hasGSAP) { try { gsap.set(slideChars, { yPercent: 0, opacity: 1 }); } catch (e) {} }
+    if (accentEl) { accentEl.classList.add('is-underlined'); }
   }
 
   /* Fallback (sem GSAP / reduced motion): titulo e sublinhado visiveis */
@@ -571,6 +705,87 @@
     window.addEventListener('scroll', function () { waStartTimer(); waSyncTeaser(); }, { passive: true });
     waStartTimer();
     waSyncTeaser();
+
+    /* i18n: relê os dados (ja traduzidos em dataset.*) e remonta o thread/chips.
+       NAO re-anexa listeners de FAB/painel (definidos uma unica vez acima). */
+    waRebuild = function () {
+      waMsgs = [waWidget.dataset.msg1, waWidget.dataset.msg2, waWidget.dataset.msg3].filter(Boolean);
+      waWelcome = waMsgs.length ? waMsgs[Math.floor(Math.random() * waMsgs.length)] : 'Ola! Como posso ajudar?';
+      waFaqs = [];
+      if (waWidget.dataset.faqs) {
+        try {
+          JSON.parse(waWidget.dataset.faqs).forEach(function (f) {
+            if (f && f.q && f.a) waFaqs.push({ q: String(f.q), a: String(f.a), used: false });
+          });
+        } catch (e) { /* data-faqs invalido: degrada para saudacao + CTA */ }
+      }
+      waBuilt = false;
+      if (waThread) waThread.innerHTML = '';
+      if (waQuick) waQuick.innerHTML = '';
+      if (waChatOpen()) waBuildChat();
+    };
   }
+
+  /* ============================================================
+     FOOTER - copiar e-mail + feedback visual (toast)
+     ============================================================ */
+  (function () {
+    var triggers = document.querySelectorAll('[data-copy-email]');
+    if (!triggers.length) return;
+
+    // Fallback legado (execCommand) para http, browsers antigos OU quando a
+    // Clipboard API existe mas rejeita (permissions policy, falta de foco, Safari).
+    function legacyCopy(text) {
+      return new Promise(function (resolve, reject) {
+        try {
+          var ta = document.createElement('textarea');
+          ta.value = text; ta.setAttribute('readonly', '');
+          ta.style.position = 'absolute'; ta.style.left = '-9999px';
+          document.body.appendChild(ta);
+          ta.select(); ta.setSelectionRange(0, text.length);
+          var ok = document.execCommand('copy');
+          document.body.removeChild(ta);
+          ok ? resolve() : reject(new Error('execCommand falhou'));
+        } catch (e) { reject(e); }
+      });
+    }
+    function copyText(text) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        return navigator.clipboard.writeText(text).catch(function () { return legacyCopy(text); });
+      }
+      return legacyCopy(text);
+    }
+
+    triggers.forEach(function (el) {
+      var wrap = el.closest('.mail-copy') || el.parentNode;
+      var timer = null;
+      el.addEventListener('click', function (e) {
+        e.preventDefault();
+        var email = el.getAttribute('data-copy-email');
+        copyText(email).then(function () {
+          if (!wrap) return;
+          wrap.classList.add('is-copied');
+          clearTimeout(timer);
+          timer = setTimeout(function () { wrap.classList.remove('is-copied'); }, 2200);
+        }).catch(function () {
+          // Ultimo recurso: abre o cliente de e-mail
+          window.location.href = 'mailto:' + email;
+        });
+      });
+    });
+  })();
+
+  /* ============================================================
+     i18n CONTRACT - re-disparo das animacoes apos troca de idioma
+     Chamado por i18n.core.js (setLang) DEPOIS de aplicar os textos no DOM.
+     ============================================================ */
+  window.__i18nRebuild = function () {
+    traceTargets.forEach(buildTextTrace);
+    buildHeroSlide();
+    showHeroFinal();
+    if (waRebuild) waRebuild();
+    var y = document.getElementById('year');
+    if (y) { try { y.textContent = String(new Date().getFullYear()); } catch (e) {} }
+  };
 
 })();
