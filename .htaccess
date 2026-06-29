@@ -88,6 +88,6 @@ AddDefaultCharset UTF-8
 </IfModule>
 
 # ------------------------------------------------------------
-#  404 -> homepage (sem pagina de erro customizada ainda)
+#  404 -> pagina de erro customizada (mantem o status 404, nao redireciona)
 # ------------------------------------------------------------
-ErrorDocument 404 /index.html
+ErrorDocument 404 /404.html
